@@ -5,7 +5,8 @@
 //
 //   critics  — Metacritic aggregate (the professional-review side)
 //   players  — Steam % positive if the game is on Steam (large-sample player
-//              sentiment), otherwise the RAWG community rating (×20)
+//              sentiment), otherwise the RAWG community rating, moved to the
+//              Steam scale (see rawgToPercent)
 //
 // The composite blends critics and players, and the balance is a live knob:
 //
@@ -45,7 +46,7 @@ export type PlayerSource = "steam" | "rawg";
 export interface Ranked extends Game {
   composite: number; // final blended score, /100
   critics: number | null; // critic signal used (Metacritic)
-  players: number | null; // player signal used (Steam % or RAWG×20)
+  players: number | null; // player signal used (Steam %, or RAWG on the Steam scale)
   playerSource: PlayerSource | null;
   playerSample: number; // reviews/ratings behind the player signal
   confidence: number; // 0–1, from player sample size

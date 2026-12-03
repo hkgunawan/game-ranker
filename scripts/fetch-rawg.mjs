@@ -1,6 +1,8 @@
 // Builds src/data/games.json fully automatically from the RAWG API — no curated
-// docs. Discovers PC + PlayStation games released 2015→today via two passes:
+// docs. Discovers PC + PlayStation games released 2015→today via three passes:
 //
+//   R. recent                — 2022→today, where RAWG often has no Metacritic
+//                              score, so the community rating decides
 //   A. critically acclaimed  — Metacritic 75–100
 //   B. popular               — most-added titles, kept if the community rates
 //                              them well with a real sample (filters shovelware)
@@ -32,7 +34,8 @@ const PS = [187, 18];
 const PLATFORMS = [PC, ...PS].join(",");
 
 const FROM_YEAR = 2015;
-const TO_YEAR = 2026;
+// From the calendar: a fixed year would shut out every new game from January on.
+const TO_YEAR = new Date().getFullYear();
 const DATES = `${FROM_YEAR}-01-01,${TO_YEAR}-12-31`;
 
 // quality gates for the popularity pass (the critic pass is gated by metacritic)
