@@ -3,7 +3,8 @@
 // Games are discovered automatically from RAWG (no curated docs). Each game
 // carries up to three signals, all normalized to /100:
 //
-//   critics  — Metacritic aggregate (the professional-review side)
+//   critics  — Metacritic aggregate (the professional-review side), or the average
+//              of all games where there is none
 //   players  — Steam % positive if the game is on Steam (large-sample player
 //              sentiment), otherwise the RAWG community rating, moved to the
 //              Steam scale (see rawgToPercent)
@@ -16,8 +17,13 @@
 //        It DEFAULTS player-heavy on purpose: pro scores can drift from how
 //        people who actually play the game feel, so players carry more weight.
 //   w′ — w scaled by sample-size confidence: a verdict from a million Steam
-//        reviews counts fully, a thin one counts less. A game with no critic
-//        score rides on players alone; one with no player data keeps critics.
+//        reviews counts fully, a thin one counts less. A game with no player
+//        data keeps the critics' score.
+//
+// A missing critic score counts as an average one. It used to count as nothing, so
+// the game was ranked on its players alone, and that was an advantage: Steam players
+// give 95% more easily than critics do. The first ten games of the list had no critic
+// score, and Elden Ring was 92nd.
 //
 // Why player-leaning: large-sample player sentiment is harder to skew than a
 // handful of professional reviews, so it's the more trustworthy default.
@@ -45,7 +51,8 @@ export type PlayerSource = "steam" | "rawg";
 
 export interface Ranked extends Game {
   composite: number; // final blended score, /100
-  critics: number | null; // critic signal used (Metacritic)
+  critics: number | null; // Metacritic score, null if there is none
+  criticsUsed: number; // what the composite is made of: that score, or the average
   players: number | null; // player signal used (Steam %, or RAWG on the Steam scale)
   playerSource: PlayerSource | null;
   playerSample: number; // reviews/ratings behind the player signal
@@ -61,7 +68,7 @@ export type Tier = "S" | "A" | "A−" | "B" | "C";
 // stays current) — a hardcoded year would silently filter out next year's
 // releases and break the /best/<year> pages once the year rolls over.
 export const CURRENT_YEAR = new Date().getFullYear();
-const PROVISIONAL_AFTER = 2025; // releases this year or later have a thin long tail
+const PROVISIONAL_FROM = CURRENT_YEAR - 1; // reviews of this and last year's games can still change
 const SAMPLE_FULL = 20_000; // player-sample size at which the verdict is fully trusted
 export const DEFAULT_USER_WEIGHT = 0.7; // player-leaning by default (critics drift)
 
@@ -86,20 +93,22 @@ function playerSignal(g: Game): { score: number; source: PlayerSource; sample: n
   if (g.steamPositive != null && g.steamReviews) {
     return { score: g.steamPositive, source: "steam", sample: g.steamReviews };
   }
-  if (g.rawgRating != null && g.rawgRatingsCount) {
+  // a rating of 0 means "too few votes" at RAWG, not a bad game
+  if (g.rawgRating && g.rawgRatingsCount) {
     return { score: rawgToPercent(g.rawgRating), source: "rawg", sample: g.rawgRatingsCount };
   }
   return null;
 }
 
-export function prior(games: Game[]): number {
+// What a missing critic score counts as: the average of all games that have one.
+export function averageCritics(games: Game[]): number {
   const crit = games.map((g) => g.metacritic).filter((s): s is number => s != null);
   if (!crit.length) return 80;
   return crit.reduce((a, b) => a + b, 0) / crit.length;
 }
 
 export function isProvisional(g: Game): boolean {
-  return g.year >= PROVISIONAL_AFTER;
+  return g.year >= PROVISIONAL_FROM;
 }
 
 // How much to trust the player score, from its sample size (0–1).
@@ -108,45 +117,36 @@ export function confidenceOf(sample: number): number {
   return Math.min(1, Math.log10(sample) / Math.log10(SAMPLE_FULL));
 }
 
-// Cutoffs calibrated against the live RAWG+Steam distribution so the tiers stay
-// meaningful (S ≈ top 8%, not half the board) under the player-heavy default.
+// Cutoffs calibrated against the live distribution so the tiers stay meaningful under the
+// player-heavy default: S is the best 8%, S and A together are the best 30%.
 export function tierOf(score: number): Tier {
-  if (score >= 94) return "S";
-  if (score >= 91) return "A";
-  if (score >= 88) return "A−";
-  if (score >= 85) return "B";
+  if (score >= 93) return "S";
+  if (score >= 90) return "A";
+  if (score >= 87) return "A−";
+  if (score >= 84) return "B";
   return "C";
 }
 
 // userWeight: 0 = critics only, 1 = players only.
+// Always rank the whole list and filter afterwards: the average comes from these games.
 export function rank(games: Game[], userWeight: number = DEFAULT_USER_WEIGHT): Ranked[] {
   const w = clamp(userWeight, 0, 1);
+  const average = averageCritics(games);
   return games
     .map((g) => {
-      const crit = g.metacritic;
+      const crit = g.metacritic ?? average;
       const ps = playerSignal(g);
       const conf = ps ? confidenceOf(ps.sample) : 0;
+      const effW = w * conf;
 
-      let composite: number;
-      let effW: number;
-      if (crit == null && ps == null) {
-        composite = 0; // no signal at all — should be filtered out upstream
-        effW = 0;
-      } else if (crit == null) {
-        composite = ps!.score; // players-only
-        effW = 1;
-      } else if (ps == null) {
-        composite = crit; // critics-only
-        effW = 0;
-      } else {
-        effW = w * conf;
-        composite = crit * (1 - effW) + ps.score * effW;
-      }
+      let composite = round1(ps ? crit * (1 - effW) + ps.score * effW : crit);
+      if (g.metacritic == null && !ps) composite = 0; // no signal at all — should be filtered out upstream
 
       return {
         ...g,
-        composite: round1(composite),
-        critics: crit,
+        composite,
+        critics: g.metacritic,
+        criticsUsed: round1(crit),
         players: ps ? round1(ps.score) : null,
         playerSource: ps?.source ?? null,
         playerSample: ps?.sample ?? 0,

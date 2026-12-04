@@ -58,7 +58,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
             <div key={g.title} style={{ display: "flex", alignItems: "center", fontSize: 34, marginTop: i === 0 ? 0 : 14 }}>
               <span style={{ display: "flex", width: 52, color: DIM }}>{i + 1}.</span>
               <span style={{ display: "flex", flex: 1, color: FG }}>{g.title}</span>
-              <span style={{ display: "flex", color: GREEN, fontWeight: 700 }}>{g.composite}</span>
+              <span style={{ display: "flex", color: GREEN, fontWeight: 700 }}>{g.composite.toFixed(1)}</span>
             </div>
           ))}
         </div>

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import games from "./games.json";
+import { rank, type Game } from "../lib/rank";
 
 // Guards the generated dataset itself. The refresh workflow runs this before it
 // commits, so a pipeline that "succeeds" while producing hollow data (Steam
@@ -21,6 +22,24 @@ describe("games.json", () => {
   it("has Steam player sentiment for most games", () => {
     const withSteam = games.filter((g) => g.steamPositive != null && g.steamReviews);
     expect(withSteam.length / games.length).toBeGreaterThanOrEqual(0.6);
+  });
+
+  it("has a critic score for most games", () => {
+    const withCritics = games.filter((g) => g.metacritic != null);
+    expect(withCritics.length / games.length).toBeGreaterThanOrEqual(0.75);
+  });
+
+  it("lists every game once", () => {
+    const slugs = games.map((g) => g.rawgSlug);
+    const pages = games.map((g) => g.steamAppId).filter((id) => id != null);
+    expect(new Set(slugs).size).toBe(slugs.length);
+    expect(new Set(pages).size).toBe(pages.length); // two games with one Steam page are the same game
+  });
+
+  // A missing critic score was once an advantage, and 22 of the first 25 games had none.
+  it("starts with games that the critics know, too", () => {
+    const top = rank(games as Game[]).slice(0, 25);
+    expect(top.filter((g) => g.critics == null).length).toBeLessThanOrEqual(3);
   });
 
   it("keeps Steam percentages in range", () => {

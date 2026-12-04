@@ -15,8 +15,13 @@ I designed it and built it with Claude Code. The site is static: it makes no API
 Every week a GitHub Actions job ([`refresh.yml`](.github/workflows/refresh.yml)) rebuilds [`games.json`](src/data/games.json) and commits it. The commit starts a new deployment.
 
 1. **Find the games** ([`fetch-rawg.mjs`](scripts/fetch-rawg.mjs)) with the [RAWG](https://rawg.io) API, in three passes: high Metacritic scores, popular games with good ratings, and recent games, because RAWG often has no Metacritic score for those.
-2. **Add the players** ([`enrich-steam.mjs`](scripts/enrich-steam.mjs)): find each title on Steam, then read how many reviews it has and how many are positive. The matching understands accents, Roman numerals and sequels, so "Spider-Man" is not "Spider-Man 2". A weak match is rejected, because no Steam data is better than wrong Steam data.
-3. **Test the result.** The tests check the data file itself, not only the code.
+2. **Keep one entry per game** ([`one-per-game.mjs`](scripts/lib/one-per-game.mjs)). RAWG lists add-ons, editions and remasters as games of their own, so The Witcher 3 was in the list four times. RAWG also knows which game they belong to, and the better known entry stays.
+3. **Add Steam** ([`enrich-steam.mjs`](scripts/enrich-steam.mjs)): find each game's page, then read how many reviews it has and how many are positive. Steam also shows the critic score of many games where RAWG has none.
+4. **Test the result.** The tests check the data file itself, not only the code.
+
+In step 3 the names have to be the same, apart from the spelling, Roman numerals and words like "Definitive Edition" ([`titles.mjs`](scripts/lib/titles.mjs)), because no Steam data is better than wrong Steam data. An older rule accepted a page when half of the words were the same, and "Control" had the reviews of "CONTROL Resonant".
+
+Everything that is decided by hand, like a page that has another name on Steam, is in one file: [`by-hand.mjs`](scripts/lib/by-hand.mjs).
 
 ## When green runs hid empty data
 
@@ -31,6 +36,17 @@ What changed on 16 November:
 
 The lesson: check the data, not only the exit code.
 
+## When a missing number was an advantage
+
+Until December 2026, a game without a critic score was ranked on its players alone. That sounds fair, but it was an advantage: 21% of the games on Steam have 95% positive reviews or more, while only 5 of 672 critic scores reach 95. So none of the first ten games had a critic score, and Elden Ring was 92nd.
+
+What changed:
+
+- The job asks Steam for the critic scores that RAWG doesn't have. Of the games since 2023, 12% had one before and 52% have one now.
+- A score that is still missing counts as the average one, and the opened row says so: "none, counts as 83.1".
+- A test looks at the first 25 games of every new data file. At most 3 of them may be without a critic score.
+- The job also stops when Steam leaves more than 5% of its questions without an answer.
+
 ## The ranking
 
 The whole model is a set of pure, unit-tested functions in [`rank.ts`](src/lib/rank.ts):
@@ -39,17 +55,17 @@ The whole model is a set of pure, unit-tested functions in [`rank.ts`](src/lib/r
 score = critics × (1 − w′) + players × w′
 ```
 
-- **critics** is the Metacritic score.
+- **critics** is the Metacritic score. If there is none, the average of all games counts.
 - **players** is the share of positive Steam reviews. For a game that is not on Steam it is the RAWG rating, moved to the Steam scale with a line fitted on 331 games that have both (`50.9 + 9.38 × rating`). Just multiplying by 20 would put PlayStation exclusives too low.
 - **w** is the weight of the players. You set it with the slider, and it starts at 0.7.
 - **w′** is that weight after a look at the number of reviews: 20,000 or more count fully, fewer count less.
-- If a game has only one of the two sides, that side is the score.
+- A game without player data keeps the critics' score.
 
 Filters change which games you see, never their scores.
 
 ## Known limits
 
-- RAWG has no Metacritic score for games from 2025 on, and almost none for 2024. Those games are ranked by players alone, so small games that their players love sit high on the list.
+- About half of the games since 2023 still have no critic score, because Steam doesn't show one for every game. They count as average, so a great new game without a score stands lower than it should. Four big games that are not on Steam, like Grand Theft Auto VI, have theirs by hand.
 - New games arrive slowly, because RAWG sorts by how many people ever added a game, and that favours older ones. [A rebuild on Steam data alone](docs/superpowers/specs/2026-08-16-steam-native-rebuild-design.md) is designed, but not built.
 
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Vitest · GitHub Actions · Vercel

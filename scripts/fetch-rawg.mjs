@@ -17,6 +17,7 @@ import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { bestGenre } from "./lib/genre.mjs";
+import { onePerGame } from "./lib/one-per-game.mjs";
 
 const KEY = process.env.RAWG_API_KEY;
 if (!KEY) {
@@ -41,7 +42,8 @@ const DATES = `${FROM_YEAR}-01-01,${TO_YEAR}-12-31`;
 // quality gates for the popularity pass (the critic pass is gated by metacritic)
 const MIN_RATING = 3.8; // RAWG community rating, 0–5
 const MIN_RATINGS_COUNT = 300; // real sample, not a handful of votes
-const MAX_GAMES = 800; // cap detail calls / list size (richer per-year coverage)
+const MAX_GAMES = 850; // about 50 of them go into another entry: add-ons, editions, doubles
+const POPULAR_RESERVE = 50; // places for pass B, or the acclaimed games take them all
 
 // RAWG's `metacritic` field is barely populated for ~2023+ (e.g. Metaphor:
 // ReFantazio, Alan Wake 2 all show null), so the acclaimed pass misses recent
@@ -208,7 +210,7 @@ for await (const r of discover(
   MAX_GAMES
 )) {
   consider(r);
-  if (bySlug.size >= MAX_GAMES) break;
+  if (bySlug.size >= MAX_GAMES - POPULAR_RESERVE) break;
 }
 console.log(`  candidates so far: ${bySlug.size}`);
 
@@ -241,6 +243,13 @@ for (const { row, plats, year } of bySlug.values()) {
   const tagNames = (detail?.tags ?? row.tags ?? []).map((t) => t.name);
   const developer = (detail?.developers ?? [])[0]?.name || "—";
 
+  // RAWG knows which entries are an add-on or another edition of a game.
+  let parents = [];
+  if (detail?.parents_count) {
+    parents = ((await api(`games/${row.id}/parent-games`)).results ?? []).map((p) => p.slug);
+    await sleep(110);
+  }
+
   games.push({
     title: row.name,
     year,
@@ -255,6 +264,7 @@ for (const { row, plats, year } of bySlug.values()) {
     modes: modesFromTags(tagNames),
     note: trimNote(detail?.description_raw),
     rawgSlug: row.slug,
+    parents,
     steamAppId: null,
     steamPositive: null,
     steamReviews: null,
@@ -263,40 +273,25 @@ for (const { row, plats, year } of bySlug.values()) {
   if (++done % 25 === 0) console.log(`  ${done}/${bySlug.size}`);
 }
 
-// RAWG sometimes lists the same game twice under different slugs — e.g. a base
-// edition and a "Digital Deluxe Edition" SKU (Black Myth: Wukong / Wu Kong).
-// The slug-based dedupe above misses these since the slugs differ. Catch them
-// here by normalized title + year, keeping whichever listing has the larger
-// community sample (the primary listing, not the edition variant).
-const normTitle = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
-const byTitleYear = new Map();
-for (const g of games) {
-  const key = `${normTitle(g.title)}|${g.year}`;
-  const existing = byTitleYear.get(key);
-  if (!existing || (g.rawgRatingsCount ?? 0) > (existing.rawgRatingsCount ?? 0)) {
-    byTitleYear.set(key, g);
-  }
-}
-const deduped = [...byTitleYear.values()];
-if (deduped.length < games.length) {
-  console.log(`\ndeduped ${games.length - deduped.length} duplicate title/edition listing(s)`);
-}
+const { games: kept, removed } = onePerGame(games);
+console.log(`\none entry per game: ${games.length} → ${kept.length}`);
+for (const { title, into } of removed) console.log(`  ${title} → ${into}`);
 
 // stable, useful default order: metacritic then rawg rating
-deduped.sort((a, b) => (b.metacritic ?? 0) - (a.metacritic ?? 0) || (b.rawgRating ?? 0) - (a.rawgRating ?? 0));
+kept.sort((a, b) => (b.metacritic ?? 0) - (a.metacritic ?? 0) || (b.rawgRating ?? 0) - (a.rawgRating ?? 0));
 
-writeFileSync(OUT, JSON.stringify(deduped, null, 2) + "\n");
+writeFileSync(OUT, JSON.stringify(kept, null, 2) + "\n");
 
 // --- stats ------------------------------------------------------------------
 
-const both = deduped.filter((g) => g.platforms.length === 2).length;
-const pcOnly = deduped.filter((g) => g.platforms.length === 1 && g.platforms[0] === "PC").length;
-const psOnly = deduped.filter((g) => g.platforms.length === 1 && g.platforms[0] === "PlayStation").length;
-const withMC = deduped.filter((g) => g.metacritic != null).length;
-console.log(`\ngames:        ${deduped.length}`);
+const both = kept.filter((g) => g.platforms.length === 2).length;
+const pcOnly = kept.filter((g) => g.platforms.length === 1 && g.platforms[0] === "PC").length;
+const psOnly = kept.filter((g) => g.platforms.length === 1 && g.platforms[0] === "PlayStation").length;
+const withMC = kept.filter((g) => g.metacritic != null).length;
+console.log(`\ngames:        ${kept.length}`);
 console.log(`  cross-plat: ${both}`);
 console.log(`  PC only:    ${pcOnly}`);
 console.log(`  PS only:    ${psOnly}`);
 console.log(`with MC:      ${withMC}`);
-console.log(`year range:   ${Math.min(...deduped.map((g) => g.year))}–${Math.max(...deduped.map((g) => g.year))}`);
+console.log(`year range:   ${Math.min(...kept.map((g) => g.year))}–${Math.max(...kept.map((g) => g.year))}`);
 console.log(`\nnext: node scripts/enrich-steam.mjs  (adds Steam player sentiment)`);

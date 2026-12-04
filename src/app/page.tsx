@@ -4,9 +4,11 @@ import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import gamesData from "@/data/games.json";
 import SiteFooter from "@/components/site-footer";
+import { GameTitle } from "@/components/game-title";
 import {
   rank,
   applyFilters,
+  averageCritics,
   genres,
   MODES,
   TIER_LABEL,
@@ -23,6 +25,7 @@ import { useTableSort, SortTh } from "@/components/sortable";
 const GAMES = gamesData as Game[];
 const ALL_GENRES = genres(GAMES);
 const MIN_YEAR = Math.min(...GAMES.map((g) => g.year));
+const AVERAGE_CRITICS = averageCritics(GAMES).toFixed(1);
 
 const DEFAULT_FILTERS: Filters = {
   yearMin: 2015,
@@ -120,7 +123,7 @@ function Detail({ g }: { g: Ranked }) {
           {g.provisional && (
             <span
               className="rounded border border-[#484f58] px-1.5 py-0.5 font-mono text-[10px] text-[#8b949e]"
-              title="released recently — long-tail reviews still settling, so the player score carries less weight"
+              title="released recently, so its reviews can still change"
             >
               provisional
             </span>
@@ -131,7 +134,9 @@ function Detail({ g }: { g: Ranked }) {
         <dt className="text-[#7d8590]" title="Metacritic critic aggregate">
           critics
         </dt>
-        <dd className="text-[#58a6ff]">{g.critics ?? "—"}</dd>
+        <dd className="text-[#58a6ff]">
+          {g.critics ?? <span className="text-[#7d8590]">none, counts as {g.criticsUsed.toFixed(1)}</span>}
+        </dd>
         <dt className="text-[#7d8590]" title={`player sentiment (${playerLabel})`}>
           players ({playerLabel})
         </dt>
@@ -144,7 +149,7 @@ function Detail({ g }: { g: Ranked }) {
         </dt>
         <dd className="text-[#8b949e]">{Math.round(g.confidence * 100)}%</dd>
         <dt className="text-[#7d8590]">composite</dt>
-        <dd className="font-semibold text-[#e6edf3]">{g.composite}</dd>
+        <dd className="font-semibold text-[#e6edf3]">{g.composite.toFixed(1)}</dd>
       </dl>
     </div>
   );
@@ -233,17 +238,19 @@ export default function Home() {
           <p className="mb-2 text-[#e6edf3]">How it&apos;s built</p>
           <ul className="space-y-1.5">
             <li>
-              <span className="text-[#3fb950]">Fully automated data pipeline.</span> No hand-curated lists — a build
-              script discovers games from the RAWG API in three passes (acclaimed by Metacritic, broadly popular, and
-              recent releases where Metacritic is still sparse), then a second pass enriches each with real Steam
-              player sentiment by matching titles (accent/edition/sequel-number-aware) against the Steam catalog.
+              <span className="text-[#3fb950]">Automated data pipeline.</span> Nobody picks the games: a script finds
+              them with the RAWG API in three passes (acclaimed by Metacritic, broadly popular, and recent releases) and
+              puts add-ons, editions and remasters into their main game. A second script finds each game on Steam for
+              its player reviews, and for the critic score where RAWG has none. The names have to be the same, because
+              no Steam data is better than the reviews of another game. The special cases, like a title that is
+              spelled differently on Steam, are set by hand in one file.
             </li>
             <li>
               <span className="text-[#58a6ff]">A transparent, tested ranking model.</span> The composite blends
               Metacritic (critics) with Steam %-positive or RAWG community rating (players), player-leaning by default,
               and scales the player weight by sample-size confidence. RAWG ratings are calibrated onto the Steam-%
-              scale with an empirical fit so console exclusives aren&apos;t underrated. It&apos;s a set of pure,
-              unit-tested functions.
+              scale with an empirical fit so console exclusives aren&apos;t underrated, and a missing critic score
+              counts as an average one, so it is never an advantage. It&apos;s a set of pure, unit-tested functions.
             </li>
             <li>
               <span className="text-[#d29922]">Static and self-updating.</span> There are no runtime API calls — the
@@ -316,8 +323,12 @@ export default function Home() {
             </li>
             <li>
               <span className="text-[#e6edf3]">w′</span> scales <span className="text-[#e6edf3]">w</span> by sample size —
-              a verdict from a million reviews counts fully, a thin one less. No critic score → players alone; no player
-              data → critics alone.
+              a verdict from a million reviews counts fully, a thin one less. No player data → critics alone.
+            </li>
+            <li>
+              <span className="text-[#e6edf3]">No critic score</span> → the average one is used ({AVERAGE_CRITICS}). On
+              players alone such a game would have an advantage, because players give a high score more easily than
+              critics do.
             </li>
           </ol>
           <p>
@@ -491,9 +502,21 @@ export default function Home() {
             <tr className="border-b border-[#21262d] font-mono text-[11px] uppercase text-[#7d8590]">
               <th className="py-2 pl-3 pr-2">#</th>
               <SortTh label="Game" sortKey="title" sort={sort} onSort={toggle} className="py-2 pr-3" />
-              <SortTh label="Year" sortKey="year" sort={sort} onSort={toggle} className="py-2 pr-3" />
-              <th className="py-2 pr-3">Platform</th>
-              <SortTh label="Genre" sortKey="genre" sort={sort} onSort={toggle} className="py-2 pr-3" />
+              <SortTh
+                label="Year"
+                sortKey="year"
+                sort={sort}
+                onSort={toggle}
+                className="hidden py-2 pr-3 sm:table-cell"
+              />
+              <th className="hidden py-2 pr-3 sm:table-cell">Platform</th>
+              <SortTh
+                label="Genre"
+                sortKey="genre"
+                sort={sort}
+                onSort={toggle}
+                className="hidden py-2 pr-3 md:table-cell"
+              />
               <SortTh label="Tier" sortKey="tier" sort={sort} onSort={toggle} className="py-2 pr-3" />
               <SortTh
                 label="Score"
@@ -522,37 +545,29 @@ export default function Home() {
                     tabIndex={0}
                     role="button"
                     aria-expanded={open}
-                    aria-label={`${g.title} — score ${g.composite}. Toggle details.`}
+                    aria-label={`${g.title} — score ${g.composite.toFixed(1)}. Toggle details.`}
                     className="cursor-pointer border-b border-[#161b22] hover:bg-[#161b22] focus:bg-[#161b22] focus:outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-emerald-500/60"
                   >
                     <td className="py-2 pl-3 pr-2 font-mono text-xs text-[#7d8590]">{i + 1}</td>
                     <td className="py-2 pr-3">
-                      <span className="text-sm text-[#e6edf3]">{g.title}</span>
-                      {g.indie && <span className="ml-1.5 text-[10px] text-[#a371f7]">◆</span>}
-                      {g.steamAppId && (
-                        <a
-                          href={`https://store.steampowered.com/app/${g.steamAppId}/`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          title={`${g.title} on Steam`}
-                          onClick={(e) => e.stopPropagation()}
-                          onKeyDown={(e) => e.stopPropagation()}
-                          className="ml-1.5 font-mono text-[11px] text-[#7d8590] hover:text-[#e6edf3]"
-                        >
-                          steam↗
-                        </a>
-                      )}
-                      <span className="ml-2 font-mono text-[11px] text-[#7d8590]">{g.developer}</span>
+                      {/* the row opens on a click, the link doesn't open the row */}
+                      <GameTitle
+                        g={g}
+                        linkProps={{ onClick: (e) => e.stopPropagation(), onKeyDown: (e) => e.stopPropagation() }}
+                      />
                     </td>
-                    <td className="py-2 pr-3 font-mono text-xs text-[#8b949e]">{g.year}</td>
-                    <td className="py-2 pr-3">
+                    <td className="hidden py-2 pr-3 font-mono text-xs text-[#8b949e] sm:table-cell">{g.year}</td>
+                    <td className="hidden py-2 pr-3 sm:table-cell">
                       <span className="flex gap-1">
                         {g.platforms.map((p) => (
                           <PlatformBadge key={p} p={p} />
                         ))}
                       </span>
                     </td>
-                    <td className="max-w-[12rem] truncate py-2 pr-3 text-xs text-[#8b949e]" title={g.genreDetail}>
+                    <td
+                      className="hidden max-w-[12rem] truncate py-2 pr-3 text-xs text-[#8b949e] md:table-cell"
+                      title={g.genreDetail}
+                    >
                       {g.genre}
                     </td>
                     <td className="py-2 pr-3">
@@ -564,7 +579,7 @@ export default function Home() {
                       </span>
                     </td>
                     <td className="py-2 pr-3 text-right font-mono text-sm font-semibold text-[#e6edf3]">
-                      {g.composite}
+                      {g.composite.toFixed(1)}
                     </td>
                   </tr>
                   {open && (

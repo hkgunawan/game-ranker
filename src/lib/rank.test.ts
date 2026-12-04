@@ -3,9 +3,10 @@ import {
   rank,
   applyFilters,
   tierOf,
-  prior,
+  averageCritics,
   isProvisional,
   confidenceOf,
+  CURRENT_YEAR,
   MODES,
   type Game,
   type Filters,
@@ -49,19 +50,25 @@ describe("tierOf", () => {
     expect(tierOf(86)).toBe("B");
     expect(tierOf(70)).toBe("C");
   });
-});
 
-describe("isProvisional", () => {
-  it("flags 2025+ releases", () => {
-    expect(isProvisional(make({ year: 2025 }))).toBe(true);
-    expect(isProvisional(make({ year: 2024 }))).toBe(false);
+  it("uses the score that is shown", () => {
+    // 92.96 is shown as 93.0, so it has to be an S like every other 93.0
+    const g = make({ metacritic: 92.96 });
+    expect(rank([g], 0)[0]).toMatchObject({ composite: 93, tier: "S" });
   });
 });
 
-describe("prior", () => {
-  it("averages every available Metacritic score", () => {
-    const p = prior([make({ metacritic: 80 }), make({ metacritic: 90 }), make({ metacritic: 100 })]);
-    expect(p).toBeCloseTo((80 + 90 + 100) / 3, 5);
+describe("isProvisional", () => {
+  it("flags the games of this and last year", () => {
+    expect(isProvisional(make({ year: CURRENT_YEAR - 1 }))).toBe(true);
+    expect(isProvisional(make({ year: CURRENT_YEAR - 2 }))).toBe(false);
+  });
+});
+
+describe("averageCritics", () => {
+  it("averages the games that have a Metacritic score", () => {
+    const games = [80, 90, 100, null].map((metacritic) => make({ metacritic }));
+    expect(averageCritics(games)).toBe(90);
   });
 });
 
@@ -106,9 +113,39 @@ describe("rank — critic/player blend", () => {
     expect(rank([g], 0.5)[0].composite).toBe(91);
   });
 
-  it("a game with no critic score rides on players alone", () => {
-    const g = make({ metacritic: null, steamPositive: 95, steamReviews: 200_000 });
-    expect(rank([g], 0)[0].composite).toBe(95); // critics-only weight ignored — no critic data
+  describe("a missing critic score", () => {
+    const players = { steamPositive: 95, steamReviews: 200_000 };
+    const games = [
+      make({ title: "Loved", metacritic: 95, ...players }),
+      make({ title: "Average", metacritic: 85, ...players }),
+      make({ title: "Disliked", metacritic: 75, ...players }),
+      make({ title: "Unknown", metacritic: null, ...players }),
+    ];
+    const score = (title: string, weight?: number) => rank(games, weight).find((g) => g.title === title)!.composite;
+
+    it("counts as an average one, at every weight", () => {
+      for (const weight of [0, 0.3, 0.7, 1]) expect(score("Unknown", weight)).toBe(score("Average", weight));
+    });
+
+    it("is no advantage: the same players and good critics rank higher", () => {
+      expect(score("Loved")).toBeGreaterThan(score("Unknown"));
+      expect(score("Unknown")).toBeGreaterThan(score("Disliked"));
+    });
+
+    it("is shown as missing, next to the number that was used", () => {
+      const unknown = rank(games).find((g) => g.title === "Unknown")!;
+      expect(unknown.critics).toBeNull();
+      expect(unknown.criticsUsed).toBe(85);
+    });
+  });
+
+  it("a RAWG rating of 0 means too few votes, not a bad game", () => {
+    expect(rank([make({ metacritic: 87, rawgRating: 0, rawgRatingsCount: 2 })], 1)[0].composite).toBe(87);
+  });
+
+  it("a game without any score goes to the end", () => {
+    const out = rank([make({ title: "Nothing", metacritic: null }), make({ title: "Low", metacritic: 40 })]);
+    expect(out.map((g) => g.title)).toEqual(["Low", "Nothing"]);
   });
 
   it("more reviews give player sentiment more pull", () => {

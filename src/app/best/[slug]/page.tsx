@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { GAME_COUNT, bestStaticParams, resolveBest, topGames } from "@/lib/best";
 import { TIER_LABEL, type Tier } from "@/lib/rank";
 import SiteFooter from "@/components/site-footer";
+import { GameTitle } from "@/components/game-title";
 
 // Statically-generated, shareable "best of" pages: /best/2024, /best/rpg,
 // /best/indie, … Each is a server-rendered top-25 snapshot of the same ranking
@@ -76,8 +77,8 @@ export default async function BestPage({ params }: { params: Promise<{ slug: str
               <tr className="border-b border-[#21262d] font-mono text-[11px] uppercase text-[#7d8590]">
                 <th className="py-2 pl-3 pr-2">#</th>
                 <th className="py-2 pr-3">Game</th>
-                <th className="py-2 pr-3">Year</th>
-                <th className="py-2 pr-3">Platform</th>
+                <th className="hidden py-2 pr-3 sm:table-cell">Year</th>
+                <th className="hidden py-2 pr-3 sm:table-cell">Platform</th>
                 <th className="py-2 pr-3">Tier</th>
                 <th className="py-2 pr-3 text-right">Score</th>
               </tr>
@@ -87,23 +88,10 @@ export default async function BestPage({ params }: { params: Promise<{ slug: str
                 <tr key={g.title} className="border-b border-[#161b22]">
                   <td className="py-2 pl-3 pr-2 font-mono text-xs text-[#7d8590]">{i + 1}</td>
                   <td className="py-2 pr-3">
-                    <span className="text-sm text-[#e6edf3]">{g.title}</span>
-                    {g.indie && <span className="ml-1.5 text-[10px] text-[#a371f7]">◆</span>}
-                    {g.steamAppId && (
-                      <a
-                        href={`https://store.steampowered.com/app/${g.steamAppId}/`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        title={`${g.title} on Steam`}
-                        className="ml-1.5 font-mono text-[11px] text-[#7d8590] hover:text-[#e6edf3]"
-                      >
-                        steam↗
-                      </a>
-                    )}
-                    <span className="ml-2 font-mono text-[11px] text-[#7d8590]">{g.developer}</span>
+                    <GameTitle g={g} />
                   </td>
-                  <td className="py-2 pr-3 font-mono text-xs text-[#8b949e]">{g.year}</td>
-                  <td className="py-2 pr-3">
+                  <td className="hidden py-2 pr-3 font-mono text-xs text-[#8b949e] sm:table-cell">{g.year}</td>
+                  <td className="hidden py-2 pr-3 sm:table-cell">
                     <span className="flex gap-1">
                       {g.platforms.map((p) => (
                         <span
@@ -126,7 +114,9 @@ export default async function BestPage({ params }: { params: Promise<{ slug: str
                       {g.tier}
                     </span>
                   </td>
-                  <td className="py-2 pr-3 text-right font-mono text-sm font-semibold text-[#e6edf3]">{g.composite}</td>
+                  <td className="py-2 pr-3 text-right font-mono text-sm font-semibold text-[#e6edf3]">
+                    {g.composite.toFixed(1)}
+                  </td>
                 </tr>
               ))}
             </tbody>

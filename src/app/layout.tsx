@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://games.hendragunawan.com"),
   title: "game-ranker — best PC & PlayStation games 2015→today",
   description:
-    "An interactive, algorithmically-ranked leaderboard of the best PC and PlayStation games. Filter by year and platform; scores merged with a transparent Bayesian model.",
+    "The best PC and PlayStation games from 2015 to today, ranked by critics (Metacritic) and players (Steam). You choose how much each side counts, and every score can be opened.",
 };
 
 export default function RootLayout({
