@@ -2,6 +2,7 @@
 //
 //   steamAppId, steamPositive, steamReviews   the game's page and what its players say
 //   developer                                 RAWG often names the publisher instead
+//   note                                      Steam's short text, and a few by hand
 //   metacritic                                only where RAWG has no critic score, which is
 //                                             nearly every game since 2023
 //
@@ -11,7 +12,8 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
-import { CRITICS, PAGES } from "./lib/by-hand.mjs";
+import { CRITICS, PAGES, TEXTS } from "./lib/by-hand.mjs";
+import { fromSteam } from "./lib/text.mjs";
 import { pickPage, SAME_NAME } from "./lib/titles.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -111,6 +113,7 @@ async function pageData(appids) {
         positive: r.percent_positive,
         reviews: r.review_count,
         developer: developer ? companyName(developer) : null,
+        text: fromSteam(item.basic_info?.short_description),
         adult: (item.content_descriptorids ?? []).includes(ADULT_ONLY),
       });
     }
@@ -176,7 +179,7 @@ for (const game of games) {
   if (loser !== game) pages.set(page.appid, { game, name: page.name });
 }
 
-// 2. What do the players say, and who made it?
+// 2. What do the players say, who made it, and what is it about?
 let data = new Map();
 try {
   data = await pageData([...pages.keys()]);
@@ -193,9 +196,11 @@ for (const [appid, { game, name }] of pages) {
   matched++;
   Object.assign(game, { steamAppId: appid, steamPositive: d.positive, steamReviews: d.reviews });
   if (d.developer) game.developer = d.developer;
+  if (d.text) game.note = d.text;
   if (d.adult) leaveOut(game, "adult only on Steam");
   report.push(`  ✓ ${game.title} → ${name} [${appid}] ${d.positive}% (${d.reviews.toLocaleString("en-US")})`);
 }
+for (const game of games) game.note = TEXTS[game.rawgSlug] ?? game.note;
 const MIN_MATCH_RATE = 0.6; // healthy runs match more than 80%
 if (matched / games.length < MIN_MATCH_RATE) stop(`Only ${matched} of ${games.length} games have Steam data.`);
 

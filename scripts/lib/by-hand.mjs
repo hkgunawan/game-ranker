@@ -86,6 +86,31 @@ export const PAGES = {
   wildstar: 376570,
 };
 
+// --- short texts (enrich-steam.mjs) -----------------------------------------
+
+// Games without a Steam page, where RAWG has no text or an old one ("is an upcoming game")
+export const TEXTS = {
+  "13-sentinels-aegis-rim":
+    "Thirteen teenagers in Japan are pulled into a war with giant machines. You follow their stories in almost any order, with tactical battles in between.",
+  "astro-bot":
+    "A 3D platformer by Team Asobi, made for the controller of the PlayStation 5. Astro's ship is broken and the crew is lost in space, so you jump from planet to planet to find the bots.",
+  "efootball-pes-2020": "Konami's football game for the season 2019/20.",
+  "final-fantasy-xiv-heavensward":
+    "The first expansion of the online game Final Fantasy XIV, about the city of Ishgard and its long war with the dragons.",
+  "final-fantasy-xiv-stormblood":
+    "The second expansion of the online game Final Fantasy XIV. Two countries, Ala Mhigo and Doma, fight to be free of the Garlean Empire.",
+  "grand-theft-aito-vi":
+    "The first new Grand Theft Auto since 2013. Jason and Lucia are a couple on the wrong side of the law, in Vice City and the rest of Leonida.",
+  "honkai-star-rail":
+    "A free role-playing game with turn-based battles, from the makers of Genshin Impact. You travel from world to world on the Astral Express.",
+  "shovel-knight-plague-of-shadows":
+    "The story of Shovel Knight from the other side. You play Plague Knight, an alchemist who throws bombs.",
+  "starraft-ii-legacy-of-the-void": // RAWG's spelling
+    "The last part of the StarCraft II trilogy. Its campaign belongs to the Protoss and their leader Artanis.",
+  "world-of-warcraft-legion":
+    "The sixth expansion of World of Warcraft. It brings the Demon Hunter, the Broken Isles and a war against the Burning Legion.",
+};
+
 // --- critic scores (enrich-steam.mjs) ---------------------------------------
 
 // Games that are not on Steam, where RAWG has no critic score either. There the critics

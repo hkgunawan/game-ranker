@@ -8,8 +8,7 @@
 //                              them well with a real sample (filters shovelware)
 //
 // Then fetches each kept game's detail for developer, genres, tags (→ modes)
-// and a short blurb. Steam player sentiment is layered on afterwards by
-// scripts/enrich-steam.mjs.
+// and a short text. Steam's data is layered on afterwards by scripts/enrich-steam.mjs.
 //
 // Needs a free RAWG key (rawg.io/apidocs — free, no card, 20k req/month):
 //   RAWG_API_KEY=xxxx node scripts/fetch-rawg.mjs
@@ -18,6 +17,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { bestGenre } from "./lib/genre.mjs";
 import { onePerGame } from "./lib/one-per-game.mjs";
+import { fromRawg } from "./lib/text.mjs";
 
 const KEY = process.env.RAWG_API_KEY;
 if (!KEY) {
@@ -161,11 +161,6 @@ function platformsOf(platformList) {
 
 const yearOf = (released) => (released ? parseInt(released.slice(0, 4), 10) : null);
 const TODAY = new Date().toISOString().slice(0, 10);
-const trimNote = (s) => {
-  if (!s) return "";
-  const firstPara = s.split(/\n+/)[0].replace(/\s+/g, " ").trim();
-  return firstPara.length > 220 ? firstPara.slice(0, 217).trimEnd() + "…" : firstPara;
-};
 
 // --- run --------------------------------------------------------------------
 
@@ -251,7 +246,7 @@ for (const { row, plats, year } of bySlug.values()) {
   }
 
   games.push({
-    title: row.name,
+    title: row.name.replace(/\s+/g, " ").trim(),
     year,
     developer,
     genre: bestGenre(genreNames),
@@ -262,7 +257,7 @@ for (const { row, plats, year } of bySlug.values()) {
     rawgRatingsCount: row.ratings_count ?? detail?.ratings_count ?? null,
     indie: genreNames.some((g) => /indie/i.test(g)),
     modes: modesFromTags(tagNames),
-    note: trimNote(detail?.description_raw),
+    note: fromRawg(detail?.description_raw), // Steam's text replaces it, if the game is there
     rawgSlug: row.slug,
     parents,
     steamAppId: null,

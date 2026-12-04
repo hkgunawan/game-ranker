@@ -42,6 +42,15 @@ describe("games.json", () => {
     expect(top.filter((g) => g.critics == null).length).toBeLessThanOrEqual(3);
   });
 
+  // In December 2026 there were 103 games with a heading, an offer, code or nothing as their text.
+  it("says in clean words what a game is about", () => {
+    const code = games.filter((g) => /<[a-z/]|##|https?:|&#?\w+;|\*|\s\s|[\r\n]/i.test(g.note));
+    expect(code.map((g) => `${g.title}: ${g.note}`)).toEqual([]);
+    const without = games.filter((g) => !g.note);
+    expect(without.length, without.map((g) => g.title).join(", ")).toBeLessThanOrEqual(games.length * 0.02);
+    expect(rank(games as Game[]).slice(0, 25).filter((g) => !g.note)).toEqual([]);
+  });
+
   it("keeps Steam percentages in range", () => {
     for (const g of games) {
       if (g.steamPositive == null) continue;

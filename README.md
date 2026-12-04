@@ -16,7 +16,7 @@ Every week a GitHub Actions job ([`refresh.yml`](.github/workflows/refresh.yml))
 
 1. **Find the games** ([`fetch-rawg.mjs`](scripts/fetch-rawg.mjs)) with the [RAWG](https://rawg.io) API, in three passes: high Metacritic scores, popular games with good ratings, and recent games, because RAWG often has no Metacritic score for those.
 2. **Keep one entry per game** ([`one-per-game.mjs`](scripts/lib/one-per-game.mjs)). RAWG lists add-ons, editions and remasters as games of their own, so The Witcher 3 was in the list four times. RAWG also knows which game they belong to, and the better known entry stays.
-3. **Add Steam** ([`enrich-steam.mjs`](scripts/enrich-steam.mjs)): find each game's page, then read how many reviews it has and how many are positive. Steam also shows the critic score of many games where RAWG has none.
+3. **Add Steam** ([`enrich-steam.mjs`](scripts/enrich-steam.mjs)): find each game's page, then read how many reviews it has and how many are positive. Steam also shows the critic score of many games where RAWG has none, and it has a short text about each game. RAWG's text is used for the others, without its headings and offers ([`text.mjs`](scripts/lib/text.mjs)).
 4. **Test the result.** The tests check the data file itself, not only the code.
 
 In step 3 the names have to be the same, apart from the spelling, Roman numerals and words like "Definitive Edition" ([`titles.mjs`](scripts/lib/titles.mjs)), because no Steam data is better than wrong Steam data. An older rule accepted a page when half of the words were the same, and "Control" had the reviews of "CONTROL Resonant".
@@ -25,7 +25,7 @@ Everything that is decided by hand, like a page that has another name on Steam, 
 
 ## When green runs hid empty data
 
-From September to November 2026, Steam first limited and then retired the endpoint that step 2 used. The script counted every error as "this game is not on Steam". The number of games with Steam data fell from 697 to 298 and then to 0, while six weekly runs in a row were green.
+From September to November 2026, Steam first limited and then retired the endpoint that step 3 used. The script counted every error as "this game is not on Steam". The number of games with Steam data fell from 697 to 298 and then to 0, while six weekly runs in a row were green.
 
 What changed on 16 November:
 
