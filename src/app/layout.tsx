@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   title: "game-ranker — best PC & PlayStation games 2015→today",
   description:
     "The best PC and PlayStation games from 2015 to today, ranked by critics (Metacritic) and players (Steam). You choose how much each side counts, and every score can be opened.",
+  openGraph: { type: "website", siteName: "game-ranker" },
+  twitter: { card: "summary_large_image" }, // the picture is opengraph-image.tsx
 };
 
 export default function RootLayout({

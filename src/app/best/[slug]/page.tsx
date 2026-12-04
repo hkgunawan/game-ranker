@@ -37,8 +37,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     description: v.blurb,
     alternates: { canonical: `/best/${slug}` },
-    openGraph: { title, description: v.blurb, type: "website", url: `/best/${slug}` },
-    twitter: { card: "summary", title, description: v.blurb },
+    openGraph: { title, description: v.blurb, type: "website", siteName: "game-ranker", url: `/best/${slug}` },
+    twitter: { card: "summary_large_image", title, description: v.blurb },
   };
 }
 
