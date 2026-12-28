@@ -22,7 +22,7 @@
     "rawgSlug": "baldurs-gate-3",
     "steamAppId": 1086940,
     "steamPositive": 96,
-    "steamReviews": 772287
+    "steamReviews": 773194
   },
   {
     "title": "Red Dead Redemption 2",
@@ -36,7 +36,7 @@
     ],
     "metacritic": 96,
     "rawgRating": 4.59,
-    "rawgRatingsCount": 5603,
+    "rawgRatingsCount": 5604,
     "indie": false,
     "modes": [
       "Single-player",
@@ -62,7 +62,7 @@
     ],
     "metacritic": 95,
     "rawgRating": 4.38,
-    "rawgRatingsCount": 1510,
+    "rawgRatingsCount": 1511,
     "indie": false,
     "modes": [
       "Single-player",
@@ -74,7 +74,7 @@
     "rawgSlug": "elden-ring",
     "steamAppId": 1245620,
     "steamPositive": 93,
-    "steamReviews": 843923
+    "steamReviews": 844858
   },
   {
     "title": "Divinity: Original Sin 2",
@@ -122,7 +122,7 @@
     "rawgSlug": "persona-5-royal",
     "steamAppId": 1687950,
     "steamPositive": 96,
-    "steamReviews": 95431
+    "steamReviews": 95729
   },
   {
     "title": "God of War (2018)",
@@ -145,7 +145,7 @@
     "rawgSlug": "god-of-war-2",
     "steamAppId": 1593500,
     "steamPositive": 95,
-    "steamReviews": 132658
+    "steamReviews": 133180
   },
   {
     "title": "Divinity: Original Sin - Enhanced Edition",
@@ -195,29 +195,6 @@
     "steamReviews": 30933
   },
   {
-    "title": "Hades",
-    "year": 2020,
-    "developer": "Supergiant Games",
-    "genre": "RPG",
-    "genreDetail": "Action, Adventure, RPG, Indie",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 93,
-    "rawgRating": 4.41,
-    "rawgRatingsCount": 2134,
-    "indie": true,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
-    "rawgSlug": "hades-2018",
-    "steamAppId": 1145360,
-    "steamPositive": 97,
-    "steamReviews": 289325
-  },
-  {
     "title": "The Last of Us Part II",
     "year": 2020,
     "developer": "Naughty Dog",
@@ -238,7 +215,30 @@
     "rawgSlug": "the-last-of-us-part-2",
     "steamAppId": 2531310,
     "steamPositive": 90,
-    "steamReviews": 38040
+    "steamReviews": 38469
+  },
+  {
+    "title": "Hades",
+    "year": 2020,
+    "developer": "Supergiant Games",
+    "genre": "RPG",
+    "genreDetail": "Action, Adventure, RPG, Indie",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 93,
+    "rawgRating": 4.41,
+    "rawgRatingsCount": 2134,
+    "indie": true,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Defy the god of the dead as you hack and slash out of the Underworld in this rogue-like dungeon crawler from the creators of Bastion, Transistor, and Pyre.",
+    "rawgSlug": "hades-2018",
+    "steamAppId": 1145360,
+    "steamPositive": 97,
+    "steamReviews": 289570
   },
   {
     "title": "Half-Life: Alyx",
@@ -274,7 +274,7 @@
     ],
     "metacritic": 92,
     "rawgRating": 4.64,
-    "rawgRatingsCount": 7303,
+    "rawgRatingsCount": 7304,
     "indie": false,
     "modes": [
       "Single-player"
@@ -475,7 +475,7 @@
     ],
     "metacritic": 91,
     "rawgRating": 4.51,
-    "rawgRatingsCount": 2315,
+    "rawgRatingsCount": 2316,
     "indie": false,
     "modes": [
       "Single-player"
@@ -520,7 +520,7 @@
     ],
     "metacritic": 91,
     "rawgRating": 4.37,
-    "rawgRatingsCount": 1716,
+    "rawgRatingsCount": 1715,
     "indie": true,
     "modes": [
       "Single-player"
@@ -552,7 +552,7 @@
     "rawgSlug": "disco-elysium",
     "steamAppId": 632470,
     "steamPositive": 92,
-    "steamReviews": 120211
+    "steamReviews": 120333
   },
   {
     "title": "Shadow of the Colossus (2018)",
@@ -565,7 +565,7 @@
     ],
     "metacritic": 91,
     "rawgRating": 4.32,
-    "rawgRatingsCount": 605,
+    "rawgRatingsCount": 606,
     "indie": false,
     "modes": [
       "Single-player"
@@ -620,7 +620,7 @@
     "rawgSlug": "metal-gear-solid-v-the-phantom-pain",
     "steamAppId": 287700,
     "steamPositive": 91,
-    "steamReviews": 74043
+    "steamReviews": 74083
   },
   {
     "title": "Overwatch",
@@ -750,7 +750,7 @@
     ],
     "metacritic": 90,
     "rawgRating": 4.38,
-    "rawgRatingsCount": 2158,
+    "rawgRatingsCount": 2160,
     "indie": false,
     "modes": [
       "Single-player"
@@ -759,7 +759,7 @@
     "rawgSlug": "shadows-die-twice",
     "steamAppId": 814380,
     "steamPositive": 95,
-    "steamReviews": 264897
+    "steamReviews": 265415
   },
   {
     "title": "The Stanley Parable: Ultra Deluxe",
@@ -853,7 +853,7 @@
     "rawgSlug": "beat-saber",
     "steamAppId": 620980,
     "steamPositive": 95,
-    "steamReviews": 70052
+    "steamReviews": 70061
   },
   {
     "title": "The Room Three",
@@ -921,7 +921,7 @@
     "rawgSlug": "sea-of-stars-2",
     "steamAppId": 1244090,
     "steamPositive": 87,
-    "steamReviews": 12420
+    "steamReviews": 12441
   },
   {
     "title": "Odin Sphere Leifthrasir",
@@ -1033,7 +1033,7 @@
     "rawgSlug": "microsoft-flight-simulator",
     "steamAppId": 1250410,
     "steamPositive": 78,
-    "steamReviews": 70834
+    "steamReviews": 70983
   },
   {
     "title": "Spelunky 2",
@@ -1169,7 +1169,7 @@
     ],
     "metacritic": 89,
     "rawgRating": 4.39,
-    "rawgRatingsCount": 2489,
+    "rawgRatingsCount": 2490,
     "indie": true,
     "modes": [
       "Single-player",
@@ -1179,7 +1179,7 @@
     "rawgSlug": "stardew-valley",
     "steamAppId": 413150,
     "steamPositive": 98,
-    "steamReviews": 912082
+    "steamReviews": 912354
   },
   {
     "title": "What Remains of Edith Finch",
@@ -1193,7 +1193,7 @@
     ],
     "metacritic": 89,
     "rawgRating": 4.38,
-    "rawgRatingsCount": 2051,
+    "rawgRatingsCount": 2053,
     "indie": true,
     "modes": [
       "Single-player"
@@ -1225,7 +1225,7 @@
     "rawgSlug": "chained-echoes",
     "steamAppId": 1229240,
     "steamPositive": 88,
-    "steamReviews": 7941
+    "steamReviews": 7986
   },
   {
     "title": "Lone Echo",
@@ -1385,7 +1385,7 @@
     "rawgSlug": "pillars-of-eternity",
     "steamAppId": 291650,
     "steamPositive": 87,
-    "steamReviews": 17130
+    "steamReviews": 17135
   },
   {
     "title": "Chicory: A Colorful Tale",
@@ -1570,7 +1570,7 @@
     "rawgSlug": "mass-effect-legendary-edition",
     "steamAppId": 1328670,
     "steamPositive": 91,
-    "steamReviews": 64831
+    "steamReviews": 64983
   },
   {
     "title": "It Takes Two",
@@ -1583,8 +1583,8 @@
       "PlayStation"
     ],
     "metacritic": 88,
-    "rawgRating": 4.46,
-    "rawgRatingsCount": 1772,
+    "rawgRating": 4.45,
+    "rawgRatingsCount": 1774,
     "indie": false,
     "modes": [
       "Co-op",
@@ -1594,7 +1594,7 @@
     "rawgSlug": "it-takes-two-2",
     "steamAppId": 1426210,
     "steamPositive": 95,
-    "steamReviews": 224671
+    "steamReviews": 225259
   },
   {
     "title": "Ori and the Blind Forest: Definitive Edition",
@@ -1630,7 +1630,7 @@
     ],
     "metacritic": 88,
     "rawgRating": 4.4,
-    "rawgRatingsCount": 2787,
+    "rawgRatingsCount": 2788,
     "indie": true,
     "modes": [
       "Single-player"
@@ -1708,7 +1708,7 @@
     "rawgSlug": "psychonauts-2",
     "steamAppId": 607080,
     "steamPositive": 95,
-    "steamReviews": 12509
+    "steamReviews": 12532
   },
   {
     "title": "Neon White",
@@ -1799,7 +1799,7 @@
     "rawgSlug": "there-is-no-game-wd",
     "steamAppId": 1240210,
     "steamPositive": 97,
-    "steamReviews": 24436
+    "steamReviews": 24485
   },
   {
     "title": "Tony Hawk's Pro Skater 1 + 2",
@@ -1824,7 +1824,7 @@
     "rawgSlug": "tony-hawks-pro-skater-12",
     "steamAppId": 2395210,
     "steamPositive": 90,
-    "steamReviews": 4544
+    "steamReviews": 4551
   },
   {
     "title": "Devil May Cry 5",
@@ -1895,7 +1895,7 @@
     "rawgSlug": "dead-cells",
     "steamAppId": 588650,
     "steamPositive": 97,
-    "steamReviews": 158232
+    "steamReviews": 158400
   },
   {
     "title": "West of Loathing",
@@ -1938,8 +1938,8 @@
     "note": "Grindstone is a puzzle game where epic adventures are just your 9-to-5. It’s your job to mine grindstones from the Creeps that lurk on the mountain in over 600 levels of intricate puzzles and hazards, all in the hopes of saving up enough grindstones to take your family on a much needed vacation.",
     "rawgSlug": "grindstone-2",
     "steamAppId": 1818690,
-    "steamPositive": 92,
-    "steamReviews": 256
+    "steamPositive": 93,
+    "steamReviews": 258
   },
   {
     "title": "Sid Meier’s Civilization VI",
@@ -2032,7 +2032,7 @@
     "rawgSlug": "kerbal-space-program",
     "steamAppId": 220200,
     "steamPositive": 95,
-    "steamReviews": 123103
+    "steamReviews": 123438
   },
   {
     "title": "Asgard's Wrath",
@@ -2078,7 +2078,7 @@
     "rawgSlug": "xcom-2",
     "steamAppId": 268500,
     "steamPositive": 84,
-    "steamReviews": 80823
+    "steamReviews": 80870
   },
   {
     "title": "Destiny: The Taken King",
@@ -2190,7 +2190,7 @@
     "rawgSlug": "rogue-legacy-2",
     "steamAppId": 1253920,
     "steamPositive": 90,
-    "steamReviews": 14320
+    "steamReviews": 14328
   },
   {
     "title": "Her Story",
@@ -2236,7 +2236,7 @@
     "rawgSlug": "deathloop-2",
     "steamAppId": 1252330,
     "steamPositive": 76,
-    "steamReviews": 20023
+    "steamReviews": 20044
   },
   {
     "title": "Injustice 2",
@@ -2273,7 +2273,7 @@
     ],
     "metacritic": 88,
     "rawgRating": 3.84,
-    "rawgRatingsCount": 1990,
+    "rawgRatingsCount": 1991,
     "indie": false,
     "modes": [
       "Single-player",
@@ -2419,7 +2419,7 @@
     "rawgSlug": "starfield",
     "steamAppId": 1716740,
     "steamPositive": 58,
-    "steamReviews": 116104
+    "steamReviews": 116231
   },
   {
     "title": "Marvel's Spider-Man",
@@ -2479,7 +2479,7 @@
     ],
     "metacritic": 87,
     "rawgRating": 4.37,
-    "rawgRatingsCount": 2054,
+    "rawgRatingsCount": 2055,
     "indie": true,
     "modes": [
       "Single-player",
@@ -2512,7 +2512,7 @@
     "rawgSlug": "final-fantasy-vii-remake",
     "steamAppId": 1462040,
     "steamPositive": 86,
-    "steamReviews": 47602
+    "steamReviews": 48042
   },
   {
     "title": "RimWorld",
@@ -2534,7 +2534,7 @@
     "rawgSlug": "rimworld",
     "steamAppId": 294100,
     "steamPositive": 97,
-    "steamReviews": 213602
+    "steamReviews": 213887
   },
   {
     "title": "Titanfall 2",
@@ -2548,7 +2548,7 @@
     ],
     "metacritic": 87,
     "rawgRating": 4.32,
-    "rawgRatingsCount": 2089,
+    "rawgRatingsCount": 2090,
     "indie": false,
     "modes": [
       "Single-player",
@@ -2629,7 +2629,7 @@
     "rawgSlug": "monster-hunter-rise",
     "steamAppId": 1446780,
     "steamPositive": 84,
-    "steamReviews": 82471
+    "steamReviews": 82593
   },
   {
     "title": "Vignettes",
@@ -2963,7 +2963,7 @@
     ],
     "metacritic": 86,
     "rawgRating": 4.37,
-    "rawgRatingsCount": 613,
+    "rawgRatingsCount": 614,
     "indie": true,
     "modes": [
       "Single-player"
@@ -2995,7 +2995,7 @@
     "rawgSlug": "nierautomata",
     "steamAppId": 524220,
     "steamPositive": 88,
-    "steamReviews": 117237
+    "steamReviews": 117389
   },
   {
     "title": "The Room 4: Old Sins",
@@ -3030,7 +3030,7 @@
       "PlayStation"
     ],
     "metacritic": 86,
-    "rawgRating": 4.37,
+    "rawgRating": 4.36,
     "rawgRatingsCount": 1438,
     "indie": false,
     "modes": [
@@ -3041,7 +3041,7 @@
     "rawgSlug": "doom-eternal",
     "steamAppId": 782330,
     "steamPositive": 91,
-    "steamReviews": 188454
+    "steamReviews": 188596
   },
   {
     "title": "KINGDOM HEARTS HD 1.5 +2.5 ReMIX",
@@ -3064,7 +3064,7 @@
     "rawgSlug": "kingdom-hearts-hd-1525-remix",
     "steamAppId": 2552430,
     "steamPositive": 86,
-    "steamReviews": 11620
+    "steamReviews": 11733
   },
   {
     "title": "Slay the Spire",
@@ -3100,7 +3100,7 @@
     ],
     "metacritic": 86,
     "rawgRating": 4.35,
-    "rawgRatingsCount": 1077,
+    "rawgRatingsCount": 1079,
     "indie": true,
     "modes": [
       "Single-player",
@@ -3110,7 +3110,7 @@
     "rawgSlug": "black-mesa",
     "steamAppId": 362890,
     "steamPositive": 94,
-    "steamReviews": 136755
+    "steamReviews": 136904
   },
   {
     "title": "Total War: WARHAMMER II",
@@ -3133,7 +3133,7 @@
     "rawgSlug": "total-war-warhammer-ii",
     "steamAppId": 594570,
     "steamPositive": 92,
-    "steamReviews": 85218
+    "steamReviews": 85227
   },
   {
     "title": "Crusader Kings III",
@@ -3156,7 +3156,7 @@
     "rawgSlug": "crusader-kings-iii",
     "steamAppId": 1158310,
     "steamPositive": 86,
-    "steamReviews": 99028
+    "steamReviews": 99579
   },
   {
     "title": "13 Sentinels: Aegis Rim",
@@ -3215,7 +3215,7 @@
     ],
     "metacritic": 86,
     "rawgRating": 4.25,
-    "rawgRatingsCount": 970,
+    "rawgRatingsCount": 971,
     "indie": false,
     "modes": [
       "Single-player"
@@ -3224,7 +3224,7 @@
     "rawgSlug": "marvels-spider-man-miles-morales",
     "steamAppId": 1817190,
     "steamPositive": 93,
-    "steamReviews": 40679
+    "steamReviews": 40893
   },
   {
     "title": "Overcooked! All You Can Eat",
@@ -3250,7 +3250,7 @@
     "rawgSlug": "overcooked-all-you-can-eat",
     "steamAppId": 1243830,
     "steamPositive": 73,
-    "steamReviews": 6044
+    "steamReviews": 6071
   },
   {
     "title": "Horizon Forbidden West",
@@ -3263,8 +3263,8 @@
       "PlayStation"
     ],
     "metacritic": 86,
-    "rawgRating": 4.18,
-    "rawgRatingsCount": 486,
+    "rawgRating": 4.19,
+    "rawgRatingsCount": 487,
     "indie": false,
     "modes": [
       "Single-player"
@@ -3343,7 +3343,7 @@
     "rawgSlug": "oxygen-not-included",
     "steamAppId": 457140,
     "steamPositive": 96,
-    "steamReviews": 138389
+    "steamReviews": 138571
   },
   {
     "title": "Synth Riders",
@@ -3366,7 +3366,7 @@
     "rawgSlug": "synth-riders",
     "steamAppId": 885000,
     "steamPositive": 92,
-    "steamReviews": 1359
+    "steamReviews": 1362
   },
   {
     "title": "Tunic",
@@ -3389,7 +3389,7 @@
     "rawgSlug": "tunic",
     "steamAppId": 553420,
     "steamPositive": 91,
-    "steamReviews": 17159
+    "steamReviews": 17192
   },
   {
     "title": "Florence",
@@ -3457,30 +3457,7 @@
     "rawgSlug": "dragon-ball-fighterz",
     "steamAppId": 678950,
     "steamPositive": 90,
-    "steamReviews": 55469
-  },
-  {
-    "title": "Wolfenstein II: The New Colossus",
-    "year": 2017,
-    "developer": "MachineGames",
-    "genre": "Shooter & FPS",
-    "genreDetail": "Action, Shooter",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 86,
-    "rawgRating": 4.09,
-    "rawgRatingsCount": 1781,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of the Nazi empire, and humanity’s last hope for liberty.",
-    "rawgSlug": "wolfenstein-2-the-new-colossus",
-    "steamAppId": 612880,
-    "steamPositive": 81,
-    "steamReviews": 35957
+    "steamReviews": 55506
   },
   {
     "title": "Monster Train",
@@ -3504,6 +3481,29 @@
     "steamAppId": 1102190,
     "steamPositive": 95,
     "steamReviews": 20016
+  },
+  {
+    "title": "Wolfenstein II: The New Colossus",
+    "year": 2017,
+    "developer": "MachineGames",
+    "genre": "Shooter & FPS",
+    "genreDetail": "Action, Shooter",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 86,
+    "rawgRating": 4.09,
+    "rawgRatingsCount": 1781,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "America, 1961. The assassination of Nazi General Deathshead was a short-lived victory. The Nazis maintain their stranglehold on the world. You are BJ Blazkowicz, aka “Terror-Billy,” member of the Resistance, scourge of the Nazi empire, and humanity’s last hope for liberty.",
+    "rawgSlug": "wolfenstein-2-the-new-colossus",
+    "steamAppId": 612880,
+    "steamPositive": 81,
+    "steamReviews": 35957
   },
   {
     "title": "Devotion",
@@ -3550,7 +3550,7 @@
     "rawgSlug": "teenage-mutant-ninja-turtles-shredders-revenge",
     "steamAppId": 1361510,
     "steamPositive": 94,
-    "steamReviews": 13111
+    "steamReviews": 13121
   },
   {
     "title": "Football Manager 2019",
@@ -3595,7 +3595,7 @@
     "rawgSlug": "total-war-warhammer",
     "steamAppId": 364360,
     "steamPositive": 79,
-    "steamReviews": 32183
+    "steamReviews": 32194
   },
   {
     "title": "Rise of the Tomb Raider",
@@ -3618,7 +3618,7 @@
     "rawgSlug": "rise-of-the-tomb-raider",
     "steamAppId": 391220,
     "steamPositive": 94,
-    "steamReviews": 130341
+    "steamReviews": 130689
   },
   {
     "title": "Ender Lilies: Quietus of the Knights",
@@ -3641,7 +3641,7 @@
     "rawgSlug": "ender-lilies-quietus-of-the-knights",
     "steamAppId": 1369630,
     "steamPositive": 93,
-    "steamReviews": 43949
+    "steamReviews": 44005
   },
   {
     "title": "Homeworld Remastered Collection",
@@ -3758,7 +3758,7 @@
     "rawgSlug": "rocket-league",
     "steamAppId": 252950,
     "steamPositive": 88,
-    "steamReviews": 432071
+    "steamReviews": 432105
   },
   {
     "title": "Heroes of the Storm",
@@ -4151,29 +4151,6 @@
     "steamReviews": 156776
   },
   {
-    "title": "SUPERHOT VR",
-    "year": 2017,
-    "developer": "SUPERHOT Team",
-    "genre": "Shooter & FPS",
-    "genreDetail": "Action, Shooter, Simulation, Indie",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 85,
-    "rawgRating": 4.37,
-    "rawgRatingsCount": 422,
-    "indie": true,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Lose track of what’s real. Commit yourself, body and mind. Confront the evocative, elegantly brutal world of SUPERHOT VR. Enemies pouring into the room from all sides, dozens of bullets coursing through the air... Wait. Something seems different in here...",
-    "rawgSlug": "superhot-vr",
-    "steamAppId": 617830,
-    "steamPositive": 82,
-    "steamReviews": 8074
-  },
-  {
     "title": "Planescape: Torment: Enhanced Edition",
     "year": 2017,
     "developer": "Beamdog",
@@ -4197,6 +4174,29 @@
     "steamReviews": 4846
   },
   {
+    "title": "SUPERHOT VR",
+    "year": 2017,
+    "developer": "SUPERHOT Team",
+    "genre": "Shooter & FPS",
+    "genreDetail": "Action, Shooter, Simulation, Indie",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 85,
+    "rawgRating": 4.37,
+    "rawgRatingsCount": 422,
+    "indie": true,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Lose track of what’s real. Commit yourself, body and mind. Confront the evocative, elegantly brutal world of SUPERHOT VR. Enemies pouring into the room from all sides, dozens of bullets coursing through the air... Wait. Something seems different in here...",
+    "rawgSlug": "superhot-vr",
+    "steamAppId": 617830,
+    "steamPositive": 82,
+    "steamReviews": 8074
+  },
+  {
     "title": "Yakuza Kiwami 2",
     "year": 2017,
     "developer": "RGG Studio",
@@ -4217,7 +4217,7 @@
     "rawgSlug": "yakuza-kiwami-2",
     "steamAppId": 3717340,
     "steamPositive": 84,
-    "steamReviews": 1526
+    "steamReviews": 1594
   },
   {
     "title": "Yakuza 0",
@@ -4277,7 +4277,7 @@
     ],
     "metacritic": 85,
     "rawgRating": 4.34,
-    "rawgRatingsCount": 2007,
+    "rawgRatingsCount": 2009,
     "indie": false,
     "modes": [
       "Single-player"
@@ -4286,7 +4286,7 @@
     "rawgSlug": "resident-evil-7-biohazard",
     "steamAppId": 418370,
     "steamPositive": 95,
-    "steamReviews": 90856
+    "steamReviews": 91009
   },
   {
     "title": "HUNTDOWN",
@@ -4355,7 +4355,7 @@
     "rawgSlug": "age-of-empires-2-definitive-edition",
     "steamAppId": 813780,
     "steamPositive": 95,
-    "steamReviews": 162137
+    "steamReviews": 162349
   },
   {
     "title": "Uncharted: The Lost Legacy",
@@ -4402,7 +4402,7 @@
     "rawgSlug": "guilty-gear-2020",
     "steamAppId": 1384160,
     "steamPositive": 88,
-    "steamReviews": 48401
+    "steamReviews": 48448
   },
   {
     "title": "Unsighted",
@@ -4439,7 +4439,7 @@
     ],
     "metacritic": 85,
     "rawgRating": 4.19,
-    "rawgRatingsCount": 1076,
+    "rawgRatingsCount": 1078,
     "indie": false,
     "modes": [
       "Single-player"
@@ -4448,7 +4448,7 @@
     "rawgSlug": "frostpunk",
     "steamAppId": 323190,
     "steamPositive": 92,
-    "steamReviews": 116099
+    "steamReviews": 116214
   },
   {
     "title": "Tales from the Borderlands: A Telltale Game Series",
@@ -4496,7 +4496,7 @@
     "rawgSlug": "kingdom-two-crowns",
     "steamAppId": 701160,
     "steamPositive": 89,
-    "steamReviews": 33866
+    "steamReviews": 33912
   },
   {
     "title": "Cities: Skylines",
@@ -4627,7 +4627,7 @@
     ],
     "metacritic": 85,
     "rawgRating": 4.05,
-    "rawgRatingsCount": 1463,
+    "rawgRatingsCount": 1464,
     "indie": false,
     "modes": [
       "Single-player"
@@ -4705,7 +4705,7 @@
     "rawgSlug": "total-war-warhammer-iii",
     "steamAppId": 1142710,
     "steamPositive": 72,
-    "steamReviews": 109443
+    "steamReviews": 109739
   },
   {
     "title": "BlazBlue: Central Fiction",
@@ -4727,8 +4727,8 @@
     "note": "Combining a 2D fighting game with a visual novel, the BlazBlue series continues on with massive fan support! The latest installation, BlazBlue: Centralfiction, serves as the ending to the Azure Saga, revealing the hidden truth of the world!",
     "rawgSlug": "blazblue-centralfiction",
     "steamAppId": 586140,
-    "steamPositive": 88,
-    "steamReviews": 10214
+    "steamPositive": 85,
+    "steamReviews": 10512
   },
   {
     "title": "Assassin's Creed Odyssey",
@@ -4797,7 +4797,7 @@
     "rawgSlug": "total-war-three-kingdoms",
     "steamAppId": 779340,
     "steamPositive": 82,
-    "steamReviews": 63653
+    "steamReviews": 63700
   },
   {
     "title": "Tales of Arise",
@@ -5195,7 +5195,7 @@
     ],
     "metacritic": 84,
     "rawgRating": 4.48,
-    "rawgRatingsCount": 1480,
+    "rawgRatingsCount": 1481,
     "indie": false,
     "modes": [
       "Single-player",
@@ -5242,7 +5242,7 @@
     ],
     "metacritic": 84,
     "rawgRating": 4.36,
-    "rawgRatingsCount": 907,
+    "rawgRatingsCount": 908,
     "indie": true,
     "modes": [
       "Single-player"
@@ -5251,7 +5251,7 @@
     "rawgSlug": "outer-wilds",
     "steamAppId": 753640,
     "steamPositive": 95,
-    "steamReviews": 92610
+    "steamReviews": 92991
   },
   {
     "title": "A Short Hike",
@@ -5274,7 +5274,7 @@
     "rawgSlug": "a-short-hike",
     "steamAppId": 1055540,
     "steamPositive": 99,
-    "steamReviews": 19644
+    "steamReviews": 19689
   },
   {
     "title": "The Walking Dead: The Telltale Definitive Series",
@@ -5297,7 +5297,7 @@
     "rawgSlug": "the-walking-dead-the-telltale-definitive-series",
     "steamAppId": 1449690,
     "steamPositive": 96,
-    "steamReviews": 39520
+    "steamReviews": 39905
   },
   {
     "title": "Desperados III",
@@ -5366,7 +5366,7 @@
     "rawgSlug": "the-messenger-2018",
     "steamAppId": 764790,
     "steamPositive": 92,
-    "steamReviews": 10883
+    "steamReviews": 10893
   },
   {
     "title": "TRIANGLE STRATEGY",
@@ -5388,7 +5388,7 @@
     "rawgSlug": "project-triangle-strategy",
     "steamAppId": 1850510,
     "steamPositive": 78,
-    "steamReviews": 3331
+    "steamReviews": 3334
   },
   {
     "title": "OneShot",
@@ -5522,7 +5522,7 @@
     "rawgSlug": "far-lone-sails",
     "steamAppId": 609320,
     "steamPositive": 95,
-    "steamReviews": 24766
+    "steamReviews": 24802
   },
   {
     "title": "Darkest Dungeon",
@@ -5605,7 +5605,7 @@
     ],
     "metacritic": 84,
     "rawgRating": 4.14,
-    "rawgRatingsCount": 2079,
+    "rawgRatingsCount": 2080,
     "indie": false,
     "modes": [
       "Single-player"
@@ -5614,7 +5614,7 @@
     "rawgSlug": "control",
     "steamAppId": 870780,
     "steamPositive": 86,
-    "steamReviews": 53915
+    "steamReviews": 54209
   },
   {
     "title": "Hyper Light Drifter",
@@ -5712,30 +5712,6 @@
     "steamReviews": 308067
   },
   {
-    "title": "Streets of Rage 4",
-    "year": 2020,
-    "developer": "Dotemu",
-    "genre": "Fighting",
-    "genreDetail": "Action, Adventure, Fighting, Indie",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 84,
-    "rawgRating": 4.08,
-    "rawgRatingsCount": 495,
-    "indie": true,
-    "modes": [
-      "Single-player",
-      "Co-op"
-    ],
-    "note": "Amongst the best beat’em up series ever created, jammin’ ‘90s beats and over the top street fighting, the iconic series Streets of Rage comes back with a masterful tribute to and revitalization of the classic action fans adore.",
-    "rawgSlug": "streets-of-rage-4",
-    "steamAppId": 985890,
-    "steamPositive": 92,
-    "steamReviews": 17509
-  },
-  {
     "title": "Thimbleweed Park",
     "year": 2017,
     "developer": "Terrible Toybox",
@@ -5757,6 +5733,30 @@
     "steamAppId": 569860,
     "steamPositive": 92,
     "steamReviews": 3663
+  },
+  {
+    "title": "Streets of Rage 4",
+    "year": 2020,
+    "developer": "Dotemu",
+    "genre": "Fighting",
+    "genreDetail": "Action, Adventure, Fighting, Indie",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 84,
+    "rawgRating": 4.07,
+    "rawgRatingsCount": 496,
+    "indie": true,
+    "modes": [
+      "Single-player",
+      "Co-op"
+    ],
+    "note": "Amongst the best beat’em up series ever created, jammin’ ‘90s beats and over the top street fighting, the iconic series Streets of Rage comes back with a masterful tribute to and revitalization of the classic action fans adore.",
+    "rawgSlug": "streets-of-rage-4",
+    "steamAppId": 985890,
+    "steamPositive": 92,
+    "steamReviews": 17532
   },
   {
     "title": "Enter the Gungeon",
@@ -5803,7 +5803,7 @@
     "rawgSlug": "shin-megami-tensei-v",
     "steamAppId": 1875830,
     "steamPositive": 91,
-    "steamReviews": 8186
+    "steamReviews": 8214
   },
   {
     "title": "Forza Motorsport 7",
@@ -5961,8 +5961,8 @@
     "note": "One of the most acclaimed adventure games of all time is now back, better than ever. Grim Fandango Remastered has the all the beautiful art and engaging story fans remember, but has also been remastered to look, sound, and control even better than the award-winning original release.",
     "rawgSlug": "grim-fandango-remastered",
     "steamAppId": 316790,
-    "steamPositive": 91,
-    "steamReviews": 7300
+    "steamPositive": 90,
+    "steamReviews": 7314
   },
   {
     "title": "Ape Out",
@@ -5975,7 +5975,7 @@
     ],
     "metacritic": 84,
     "rawgRating": 3.99,
-    "rawgRatingsCount": 303,
+    "rawgRatingsCount": 304,
     "indie": true,
     "modes": [
       "Single-player"
@@ -6028,7 +6028,7 @@
     "rawgSlug": "magic-the-gathering-arena",
     "steamAppId": 2141910,
     "steamPositive": 61,
-    "steamReviews": 33875
+    "steamReviews": 33918
   },
   {
     "title": "Supraland",
@@ -6121,7 +6121,7 @@
     "rawgSlug": "salt-and-sanctuary",
     "steamAppId": 283640,
     "steamPositive": 89,
-    "steamReviews": 20237
+    "steamReviews": 20255
   },
   {
     "title": "Griftlands",
@@ -6686,7 +6686,7 @@
     ],
     "metacritic": 83,
     "rawgRating": 4.39,
-    "rawgRatingsCount": 1080,
+    "rawgRatingsCount": 1081,
     "indie": false,
     "modes": [
       "Single-player"
@@ -6831,7 +6831,7 @@
     "rawgSlug": "hitman-3",
     "steamAppId": 1659040,
     "steamPositive": 87,
-    "steamReviews": 62373
+    "steamReviews": 62448
   },
   {
     "title": "The Banner Saga 3",
@@ -6868,7 +6868,7 @@
     ],
     "metacritic": 83,
     "rawgRating": 4.24,
-    "rawgRatingsCount": 1494,
+    "rawgRatingsCount": 1495,
     "indie": true,
     "modes": [
       "Single-player"
@@ -6900,7 +6900,7 @@
     "rawgSlug": "hellblade-senuas-sacrifice",
     "steamAppId": 414340,
     "steamPositive": 90,
-    "steamReviews": 67146
+    "steamReviews": 67198
   },
   {
     "title": "Gris",
@@ -7026,7 +7026,7 @@
     ],
     "metacritic": 83,
     "rawgRating": 4.12,
-    "rawgRatingsCount": 3794,
+    "rawgRatingsCount": 3795,
     "indie": false,
     "modes": [
       "Single-player"
@@ -7058,7 +7058,7 @@
     "rawgSlug": "yakuza-kiwami",
     "steamAppId": 3717330,
     "steamPositive": 83,
-    "steamReviews": 1999
+    "steamReviews": 2400
   },
   {
     "title": "Detention",
@@ -7173,7 +7173,7 @@
     "rawgSlug": "hearts-of-iron-iv",
     "steamAppId": 394360,
     "steamPositive": 89,
-    "steamReviews": 268238
+    "steamReviews": 269021
   },
   {
     "title": "Dishonored: Death of the Outsider",
@@ -7494,7 +7494,7 @@
     "rawgSlug": "steel-division-normandy-44",
     "steamAppId": 572410,
     "steamPositive": 74,
-    "steamReviews": 4784
+    "steamReviews": 4786
   },
   {
     "title": "Four Last Things",
@@ -7530,7 +7530,7 @@
     ],
     "metacritic": 83,
     "rawgRating": 3.87,
-    "rawgRatingsCount": 981,
+    "rawgRatingsCount": 982,
     "indie": false,
     "modes": [
       "Single-player",
@@ -7541,7 +7541,7 @@
     "rawgSlug": "borderlands-3",
     "steamAppId": 397540,
     "steamPositive": 81,
-    "steamReviews": 128701
+    "steamReviews": 128757
   },
   {
     "title": "Buried Stars",
@@ -7635,7 +7635,7 @@
     "rawgSlug": "dont-starve-together",
     "steamAppId": 322330,
     "steamPositive": 94,
-    "steamReviews": 383904
+    "steamReviews": 384192
   },
   {
     "title": "MLB The Show 20",
@@ -7683,7 +7683,7 @@
     "rawgSlug": "division-2",
     "steamAppId": 2221490,
     "steamPositive": 79,
-    "steamReviews": 35190
+    "steamReviews": 35243
   },
   {
     "title": "The Sexy Brutale",
@@ -7706,7 +7706,7 @@
     "rawgSlug": "the-sexy-brutale",
     "steamAppId": 552590,
     "steamPositive": 90,
-    "steamReviews": 2938
+    "steamReviews": 2940
   },
   {
     "title": "Prison Architect",
@@ -8169,7 +8169,7 @@
     "rawgSlug": "gnosia",
     "steamAppId": 1608290,
     "steamPositive": 93,
-    "steamReviews": 4977
+    "steamReviews": 4980
   },
   {
     "title": "Little Nightmares II",
@@ -8192,7 +8192,7 @@
     "rawgSlug": "little-nightmares-ii",
     "steamAppId": 860510,
     "steamPositive": 92,
-    "steamReviews": 51057
+    "steamReviews": 51122
   },
   {
     "title": "NieR Replicant v1.22474487139...",
@@ -8284,7 +8284,7 @@
     "rawgSlug": "crosscode",
     "steamAppId": 368340,
     "steamPositive": 91,
-    "steamReviews": 16592
+    "steamReviews": 16603
   },
   {
     "title": "AI: The Somnium Files",
@@ -8351,8 +8351,8 @@
     "note": "Get ready for a Yakuza experience of unprecedented scale! Follow five characters across five Japanese cities, each trying to achieve their dream. The connections between them bring them together, but the conflict that unfolds is nothing any of them could have predicted.",
     "rawgSlug": "yakuza-5-remastered",
     "steamAppId": 1105510,
-    "steamPositive": 88,
-    "steamReviews": 6328
+    "steamPositive": 87,
+    "steamReviews": 6361
   },
   {
     "title": "The Banner Saga 2",
@@ -8491,7 +8491,7 @@
     "rawgSlug": "everhood",
     "steamAppId": 1229380,
     "steamPositive": 95,
-    "steamReviews": 11486
+    "steamReviews": 11488
   },
   {
     "title": "Football Manager 2021",
@@ -8538,7 +8538,7 @@
     "rawgSlug": "overcooked-2",
     "steamAppId": 728880,
     "steamPositive": 90,
-    "steamReviews": 63262
+    "steamReviews": 63410
   },
   {
     "title": "A Plague Tale: Innocence",
@@ -8598,7 +8598,7 @@
     ],
     "metacritic": 82,
     "rawgRating": 4.14,
-    "rawgRatingsCount": 835,
+    "rawgRatingsCount": 836,
     "indie": false,
     "modes": [
       "Single-player"
@@ -8655,8 +8655,8 @@
     "note": "Adventurers, it’s time to unite! Gather your friends and battle the dark forces that have overtaken the world of Resolution Games' award-winning RPG dungeon crawler, Demeo. The next generation of tabletop adventure has arrived!",
     "rawgSlug": "demeo",
     "steamAppId": 1484280,
-    "steamPositive": 87,
-    "steamReviews": 1714
+    "steamPositive": 86,
+    "steamReviews": 1717
   },
   {
     "title": "Pillars of Eternity II: Deadfire",
@@ -8679,7 +8679,7 @@
     "rawgSlug": "pillars-of-eternity-ii-deadfire",
     "steamAppId": 560130,
     "steamPositive": 87,
-    "steamReviews": 14813
+    "steamReviews": 14825
   },
   {
     "title": "The Last Guardian",
@@ -8841,7 +8841,7 @@
     "rawgSlug": "sky-light-awaits",
     "steamAppId": 2325290,
     "steamPositive": 86,
-    "steamReviews": 26787
+    "steamReviews": 26859
   },
   {
     "title": "Mortal Kombat 11",
@@ -9053,7 +9053,7 @@
     "rawgSlug": "hardspace-shipbreaker",
     "steamAppId": 1161580,
     "steamPositive": 89,
-    "steamReviews": 19642
+    "steamReviews": 19652
   },
   {
     "title": "Before I Forget",
@@ -9121,7 +9121,7 @@
     "rawgSlug": "endless-space-2",
     "steamAppId": 392110,
     "steamPositive": 83,
-    "steamReviews": 17377
+    "steamReviews": 17402
   },
   {
     "title": "FINAL FANTASY XV",
@@ -9167,7 +9167,7 @@
     "rawgSlug": "middle-earth-shadow-of-war",
     "steamAppId": 356190,
     "steamPositive": 88,
-    "steamReviews": 88958
+    "steamReviews": 89068
   },
   {
     "title": "Kingdom Hearts III",
@@ -9419,8 +9419,8 @@
     "note": "Are you ready to get sliced in half? The year is 2089 and a giant disc has appeared in orbit of Jupiter. Step into the oversized space suit of a brave scientist and explore this sprawling intergalactic slaughterhouse.",
     "rawgSlug": "disc-room-2",
     "steamAppId": 1229580,
-    "steamPositive": 93,
-    "steamReviews": 1004
+    "steamPositive": 92,
+    "steamReviews": 1009
   },
   {
     "title": "UnMetal",
@@ -9464,8 +9464,8 @@
     "note": "Umurangi Generation is a first person photography game in the shitty future. Set in Tauranga Aotearoa off the back of an impending crisis you are a courier for the Tauranga Express. Throughout the game you will unlock a variety of lenses and equipment.",
     "rawgSlug": "umurangi-generation",
     "steamAppId": 1223500,
-    "steamPositive": 91,
-    "steamReviews": 1150
+    "steamPositive": 90,
+    "steamReviews": 1155
   },
   {
     "title": "Assassin's Creed Valhalla",
@@ -9488,7 +9488,7 @@
     "rawgSlug": "assassins-creed-valhalla",
     "steamAppId": 2208920,
     "steamPositive": 70,
-    "steamReviews": 43163
+    "steamReviews": 43362
   },
   {
     "title": "Warhammer: Vermintide 2",
@@ -9513,7 +9513,7 @@
     "rawgSlug": "warhammer-vermintide-2",
     "steamAppId": 552500,
     "steamPositive": 84,
-    "steamReviews": 91390
+    "steamReviews": 91423
   },
   {
     "title": "This War of Mine: The Little Ones",
@@ -9607,7 +9607,7 @@
     "rawgSlug": "destiny-2",
     "steamAppId": 1085660,
     "steamPositive": 78,
-    "steamReviews": 665820
+    "steamReviews": 666001
   },
   {
     "title": "Invisible, Inc.",
@@ -10066,7 +10066,7 @@
     "rawgSlug": "world-of-warships-legends",
     "steamAppId": 2964090,
     "steamPositive": 65,
-    "steamReviews": 940
+    "steamReviews": 949
   },
   {
     "title": "RunGunJumpGun",
@@ -10271,7 +10271,7 @@
     "rawgSlug": "deltarune",
     "steamAppId": 1671210,
     "steamPositive": 98,
-    "steamReviews": 133954
+    "steamReviews": 134302
   },
   {
     "title": "Firewatch",
@@ -10285,7 +10285,7 @@
     ],
     "metacritic": 81,
     "rawgRating": 4.3,
-    "rawgRatingsCount": 2515,
+    "rawgRatingsCount": 2516,
     "indie": true,
     "modes": [
       "Single-player"
@@ -10316,8 +10316,8 @@
     "note": "If you can't save the one you love… How can you save humanity? Sequel to the visual novel cult classic. Experience an alternate worldline of STEINS;GATE.",
     "rawgSlug": "steinsgate-0",
     "steamAppId": 825630,
-    "steamPositive": 95,
-    "steamReviews": 8106
+    "steamPositive": 96,
+    "steamReviews": 8125
   },
   {
     "title": "Pathfinder: Wrath of the Righteous",
@@ -10340,7 +10340,7 @@
     "rawgSlug": "pathfinder-wrath-of-the-righteous",
     "steamAppId": 1184370,
     "steamPositive": 82,
-    "steamReviews": 35039
+    "steamReviews": 35095
   },
   {
     "title": "Batman: Arkham Knight",
@@ -10386,7 +10386,7 @@
     "rawgSlug": "metro-exodus",
     "steamAppId": 412020,
     "steamPositive": 89,
-    "steamReviews": 120246
+    "steamReviews": 120497
   },
   {
     "title": "Alba: A Wildlife Adventure",
@@ -10478,7 +10478,7 @@
     "rawgSlug": "overcooked",
     "steamAppId": 448510,
     "steamPositive": 89,
-    "steamReviews": 13736
+    "steamReviews": 13745
   },
   {
     "title": "Football Manager 2018",
@@ -10568,7 +10568,7 @@
     "rawgSlug": "assassins-creed-origins",
     "steamAppId": 582160,
     "steamPositive": 85,
-    "steamReviews": 121622
+    "steamReviews": 121754
   },
   {
     "title": "SteamWorld Heist",
@@ -10719,7 +10719,7 @@
     ],
     "metacritic": 81,
     "rawgRating": 3.82,
-    "rawgRatingsCount": 851,
+    "rawgRatingsCount": 852,
     "indie": true,
     "modes": [
       "Single-player",
@@ -10845,7 +10845,7 @@
     "rawgSlug": "wingspan",
     "steamAppId": 1054490,
     "steamPositive": 94,
-    "steamReviews": 10127
+    "steamReviews": 10214
   },
   {
     "title": "Gunvolt Chronicles: Luminous Avenger iX",
@@ -10871,29 +10871,6 @@
     "steamReviews": 754
   },
   {
-    "title": "Plants vs. Zombies Garden Warfare 2",
-    "year": 2016,
-    "developer": "PopCap",
-    "genre": "Shooter & FPS",
-    "genreDetail": "Action, Shooter",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 81,
-    "rawgRating": 3.63,
-    "rawgRatingsCount": 176,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Ready the Peashooters and prepare for the craziest, funniest shooter in the universe: Plants vs. Zombies Garden Warfare 2.",
-    "rawgSlug": "plants-vs-zombies-garden-warfare-2",
-    "steamAppId": 1922560,
-    "steamPositive": 90,
-    "steamReviews": 46736
-  },
-  {
     "title": "Lonely Mountains: Downhill",
     "year": 2019,
     "developer": "Megagon Industries",
@@ -10915,6 +10892,29 @@
     "steamAppId": 711540,
     "steamPositive": 89,
     "steamReviews": 2779
+  },
+  {
+    "title": "Plants vs. Zombies Garden Warfare 2",
+    "year": 2016,
+    "developer": "PopCap",
+    "genre": "Shooter & FPS",
+    "genreDetail": "Action, Shooter",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 81,
+    "rawgRating": 3.63,
+    "rawgRatingsCount": 176,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Ready the Peashooters and prepare for the craziest, funniest shooter in the universe: Plants vs. Zombies Garden Warfare 2.",
+    "rawgSlug": "plants-vs-zombies-garden-warfare-2",
+    "steamAppId": 1922560,
+    "steamPositive": 90,
+    "steamReviews": 46736
   },
   {
     "title": "FORM",
@@ -11031,30 +11031,7 @@
     "rawgSlug": "lost-ark",
     "steamAppId": 1599340,
     "steamPositive": 70,
-    "steamReviews": 203202
-  },
-  {
-    "title": "World of Warships",
-    "year": 2015,
-    "developer": "Wargaming Group Limited",
-    "genre": "Action & Adventure",
-    "genreDetail": "Action",
-    "platforms": [
-      "PC"
-    ],
-    "metacritic": 81,
-    "rawgRating": 3.16,
-    "rawgRatingsCount": 176,
-    "indie": false,
-    "modes": [
-      "Co-op",
-      "Live-service"
-    ],
-    "note": "Immerse yourself in thrilling naval battles and assemble an armada of over 800 ships from the first half of the 20th century — from stealthy destroyers to gigantic battleships. Change the look of your ship, choose upgrades to suit your play style, and go into battle with other players!",
-    "rawgSlug": "world-of-warships",
-    "steamAppId": 552990,
-    "steamPositive": 76,
-    "steamReviews": 162841
+    "steamReviews": 203192
   },
   {
     "title": "The Journey Down: Chapter Three",
@@ -11135,7 +11112,7 @@
     ],
     "metacritic": 80,
     "rawgRating": 4.28,
-    "rawgRatingsCount": 2253,
+    "rawgRatingsCount": 2254,
     "indie": false,
     "modes": [
       "Single-player"
@@ -11167,7 +11144,7 @@
     "rawgSlug": "teardown-2",
     "steamAppId": 1167630,
     "steamPositive": 95,
-    "steamReviews": 130217
+    "steamReviews": 130521
   },
   {
     "title": "Star Wars Jedi: Fallen Order",
@@ -11238,7 +11215,7 @@
     "rawgSlug": "resident-evil-3",
     "steamAppId": 952060,
     "steamPositive": 84,
-    "steamReviews": 93309
+    "steamReviews": 93577
   },
   {
     "title": "Plague Inc: Evolved",
@@ -11393,7 +11370,7 @@
     ],
     "metacritic": 80,
     "rawgRating": 3.85,
-    "rawgRatingsCount": 1495,
+    "rawgRatingsCount": 1496,
     "indie": false,
     "modes": [
       "Single-player"
@@ -11425,7 +11402,7 @@
     "rawgSlug": "lego-star-wars-the-sywalker-saga",
     "steamAppId": 920210,
     "steamPositive": 90,
-    "steamReviews": 38726
+    "steamReviews": 38758
   },
   {
     "title": "Ghost Song",
@@ -11461,7 +11438,7 @@
     ],
     "metacritic": 79,
     "rawgRating": 4.34,
-    "rawgRatingsCount": 3361,
+    "rawgRatingsCount": 3362,
     "indie": false,
     "modes": [
       "Single-player"
@@ -11470,7 +11447,7 @@
     "rawgSlug": "detroit-become-human",
     "steamAppId": 1222140,
     "steamPositive": 96,
-    "steamReviews": 238045
+    "steamReviews": 239620
   },
   {
     "title": "Dark Souls II: Scholar of the First Sin",
@@ -11484,7 +11461,7 @@
     ],
     "metacritic": 79,
     "rawgRating": 4.14,
-    "rawgRatingsCount": 1232,
+    "rawgRatingsCount": 1233,
     "indie": false,
     "modes": [
       "Single-player",
@@ -11518,7 +11495,7 @@
     "rawgSlug": "until-dawn",
     "steamAppId": 2172010,
     "steamPositive": 83,
-    "steamReviews": 3825
+    "steamReviews": 3852
   },
   {
     "title": "Sifu",
@@ -11578,7 +11555,7 @@
     ],
     "metacritic": 79,
     "rawgRating": 3.87,
-    "rawgRatingsCount": 385,
+    "rawgRatingsCount": 386,
     "indie": true,
     "modes": [
       "Single-player"
@@ -11601,7 +11578,7 @@
     ],
     "metacritic": 79,
     "rawgRating": 3.84,
-    "rawgRatingsCount": 1783,
+    "rawgRatingsCount": 1784,
     "indie": false,
     "modes": [
       "Single-player",
@@ -11611,7 +11588,7 @@
     "rawgSlug": "watch_dogs-2",
     "steamAppId": 447040,
     "steamPositive": 81,
-    "steamReviews": 100784
+    "steamReviews": 101068
   },
   {
     "title": "Mafia: Definitive Edition",
@@ -11658,7 +11635,7 @@
     "rawgSlug": "mount-blade-ii-bannerlord",
     "steamAppId": 261550,
     "steamPositive": 87,
-    "steamReviews": 235302
+    "steamReviews": 235553
   },
   {
     "title": "A Way Out",
@@ -11682,7 +11659,7 @@
     "rawgSlug": "a-way-out-2018",
     "steamAppId": 1222700,
     "steamPositive": 87,
-    "steamReviews": 79640
+    "steamReviews": 80182
   },
   {
     "title": "Stellaris",
@@ -11704,7 +11681,7 @@
     "rawgSlug": "stellaris",
     "steamAppId": 281990,
     "steamPositive": 84,
-    "steamReviews": 141878
+    "steamReviews": 142404
   },
   {
     "title": "Windjammers 2",
@@ -11749,7 +11726,7 @@
     "rawgSlug": "doki-doki-literature-club",
     "steamAppId": 698780,
     "steamPositive": 96,
-    "steamReviews": 235838
+    "steamReviews": 237353
   },
   {
     "title": "Blasphemous",
@@ -11763,7 +11740,7 @@
     ],
     "metacritic": 78,
     "rawgRating": 4.05,
-    "rawgRatingsCount": 587,
+    "rawgRatingsCount": 588,
     "indie": true,
     "modes": [
       "Single-player"
@@ -11786,7 +11763,7 @@
     ],
     "metacritic": 78,
     "rawgRating": 3.94,
-    "rawgRatingsCount": 786,
+    "rawgRatingsCount": 787,
     "indie": false,
     "modes": [
       "Single-player"
@@ -11818,7 +11795,7 @@
     "rawgSlug": "shadow-of-the-tomb-raider",
     "steamAppId": 750920,
     "steamPositive": 84,
-    "steamReviews": 73493
+    "steamReviews": 73708
   },
   {
     "title": "System Shock",
@@ -11855,7 +11832,7 @@
     ],
     "metacritic": 78,
     "rawgRating": 3.8,
-    "rawgRatingsCount": 1039,
+    "rawgRatingsCount": 1040,
     "indie": false,
     "modes": [
       "Single-player",
@@ -11914,7 +11891,7 @@
     "rawgSlug": "overwatch-2",
     "steamAppId": 2357570,
     "steamPositive": 32,
-    "steamReviews": 436423
+    "steamReviews": 437272
   },
   {
     "title": "As Dusk Falls",
@@ -11996,7 +11973,7 @@
     ],
     "metacritic": 77,
     "rawgRating": 3.65,
-    "rawgRatingsCount": 449,
+    "rawgRatingsCount": 450,
     "indie": false,
     "modes": [
       "Single-player",
@@ -12006,7 +11983,7 @@
     "rawgSlug": "dying-light-2",
     "steamAppId": 534380,
     "steamPositive": 79,
-    "steamReviews": 169030
+    "steamReviews": 170003
   },
   {
     "title": "Tchia",
@@ -12218,7 +12195,7 @@
     "rawgSlug": "tom-clancys-rainbow-six-siege-2",
     "steamAppId": 359550,
     "steamPositive": 81,
-    "steamReviews": 1582443
+    "steamReviews": 1584423
   },
   {
     "title": "Beholder",
@@ -12255,7 +12232,7 @@
     ],
     "metacritic": 75,
     "rawgRating": 3.8,
-    "rawgRatingsCount": 776,
+    "rawgRatingsCount": 777,
     "indie": false,
     "modes": [
       "Single-player"
@@ -12264,7 +12241,7 @@
     "rawgSlug": "life-is-strange-2",
     "steamAppId": 532210,
     "steamPositive": 85,
-    "steamReviews": 22559
+    "steamReviews": 22605
   },
   {
     "title": "Dead Island 2",
@@ -12289,7 +12266,7 @@
     "rawgSlug": "dead-island-2",
     "steamAppId": 934700,
     "steamPositive": 77,
-    "steamReviews": 24847
+    "steamReviews": 24943
   },
   {
     "title": "Knights of Honor II – Sovereign",
@@ -12380,7 +12357,7 @@
     "rawgSlug": "dying-light",
     "steamAppId": 239140,
     "steamPositive": 95,
-    "steamReviews": 379385
+    "steamReviews": 380095
   },
   {
     "title": "Days Gone",
@@ -12394,7 +12371,7 @@
     ],
     "metacritic": 74,
     "rawgRating": 3.98,
-    "rawgRatingsCount": 1415,
+    "rawgRatingsCount": 1416,
     "indie": false,
     "modes": [
       "Single-player"
@@ -12471,7 +12448,7 @@
     "rawgSlug": "warhammer-40000-darktide",
     "steamAppId": 1361210,
     "steamPositive": 72,
-    "steamReviews": 111594
+    "steamReviews": 111943
   },
   {
     "title": "9 Years of Shadows",
@@ -12533,7 +12510,7 @@
     ],
     "metacritic": 73,
     "rawgRating": 4.24,
-    "rawgRatingsCount": 3072,
+    "rawgRatingsCount": 3073,
     "indie": false,
     "modes": [
       "Single-player"
@@ -12565,7 +12542,7 @@
     "rawgSlug": "atomic-heart",
     "steamAppId": 668580,
     "steamPositive": 82,
-    "steamReviews": 48453
+    "steamReviews": 48990
   },
   {
     "title": "Anno: Mutationem",
@@ -12650,7 +12627,7 @@
     ],
     "metacritic": 72,
     "rawgRating": 4.28,
-    "rawgRatingsCount": 1339,
+    "rawgRatingsCount": 1340,
     "indie": true,
     "modes": [
       "Single-player"
@@ -12765,7 +12742,7 @@
     ],
     "metacritic": 71,
     "rawgRating": 4.05,
-    "rawgRatingsCount": 1489,
+    "rawgRatingsCount": 1490,
     "indie": false,
     "modes": [
       "Single-player"
@@ -12774,7 +12751,7 @@
     "rawgSlug": "kingdom-come-deliverance",
     "steamAppId": 379430,
     "steamPositive": 83,
-    "steamReviews": 145903
+    "steamReviews": 146053
   },
   {
     "title": "Rune Factory 5",
@@ -12866,7 +12843,7 @@
     "rawgSlug": "human-fall-flat",
     "steamAppId": 477160,
     "steamPositive": 94,
-    "steamReviews": 176726
+    "steamReviews": 176827
   },
   {
     "title": "Shadow Warrior 3",
@@ -13084,8 +13061,8 @@
       "PC"
     ],
     "metacritic": 66,
-    "rawgRating": 3.9,
-    "rawgRatingsCount": 1358,
+    "rawgRating": 3.91,
+    "rawgRatingsCount": 1359,
     "indie": false,
     "modes": [
       "Single-player"
@@ -13142,7 +13119,7 @@
     "rawgSlug": "mafia-ii-definitive-edition",
     "steamAppId": 1030830,
     "steamPositive": 74,
-    "steamReviews": 29874
+    "steamReviews": 30010
   },
   {
     "title": "Know by Heart",
@@ -13187,8 +13164,8 @@
     "note": "Broken Pieces is a psychological thriller taking place in a french coastal village somehow outside the flow of time. Solve the mysteries by putting the pieces of the story back together by figuring out the enigma behind this mystical place.",
     "rawgSlug": "broken-pieces",
     "steamAppId": 1293730,
-    "steamPositive": 71,
-    "steamReviews": 416
+    "steamPositive": 72,
+    "steamReviews": 418
   },
   {
     "title": "Vampire: The Masquerade – Swansong",
@@ -13325,7 +13302,7 @@
     "rawgSlug": "gungrave-gore",
     "steamAppId": 1630110,
     "steamPositive": 71,
-    "steamReviews": 782
+    "steamReviews": 795
   },
   {
     "title": "Babylon's Fall",
@@ -13394,8 +13371,8 @@
     "note": "POSTAL 4: No Regerts is a satirical and outrageous comedic open world first person shooter and the long-awaited true sequel to what’s been fondly dubbed as \"The Worst Game Ever\", POSTAL 2!",
     "rawgSlug": "postal-4-no-regerts",
     "steamAppId": 707030,
-    "steamPositive": 67,
-    "steamReviews": 11067
+    "steamPositive": 66,
+    "steamReviews": 11115
   },
   {
     "title": "The Last of Us Part I",
@@ -13418,7 +13395,7 @@
     "rawgSlug": "the-last-of-us-part-i",
     "steamAppId": 1888930,
     "steamPositive": 85,
-    "steamReviews": 69194
+    "steamReviews": 69730
   },
   {
     "title": "Resident Evil 4",
@@ -13478,7 +13455,7 @@
     ],
     "metacritic": 92,
     "rawgRating": 4.44,
-    "rawgRatingsCount": 198,
+    "rawgRatingsCount": 199,
     "indie": false,
     "modes": [
       "Single-player"
@@ -13487,7 +13464,7 @@
     "rawgSlug": "resident-evil-9-requiem",
     "steamAppId": 3764200,
     "steamPositive": 96,
-    "steamReviews": 121337
+    "steamReviews": 121760
   },
   {
     "title": "Clair Obscur: Expedition 33",
@@ -13509,8 +13486,8 @@
     "note": "Lead the members of Expedition 33 on their quest to destroy the Paintress so that she can never paint death again. Explore a world of wonders inspired by Belle Époque France and battle unique enemies in this turn-based RPG with real-time mechanics.",
     "rawgSlug": "clair-obscur-expedition-33",
     "steamAppId": 1903340,
-    "steamPositive": 95,
-    "steamReviews": 186724
+    "steamPositive": 94,
+    "steamReviews": 187117
   },
   {
     "title": "God of War: Ragnarök",
@@ -13523,7 +13500,7 @@
       "PlayStation"
     ],
     "metacritic": 90,
-    "rawgRating": 4.42,
+    "rawgRating": 4.41,
     "rawgRatingsCount": 820,
     "indie": false,
     "modes": [
@@ -13533,7 +13510,7 @@
     "rawgSlug": "god-of-war-ragnarok",
     "steamAppId": 2322010,
     "steamPositive": 89,
-    "steamReviews": 33954
+    "steamReviews": 34188
   },
   {
     "title": "007 First Light",
@@ -13556,7 +13533,7 @@
     "rawgSlug": "007-first-light",
     "steamAppId": 3768760,
     "steamPositive": 90,
-    "steamReviews": 42723
+    "steamReviews": 43875
   },
   {
     "title": "Dispatch",
@@ -13570,7 +13547,7 @@
     ],
     "metacritic": 87,
     "rawgRating": 4.4,
-    "rawgRatingsCount": 254,
+    "rawgRatingsCount": 255,
     "indie": true,
     "modes": [
       "Single-player"
@@ -13627,7 +13604,7 @@
     "rawgSlug": "warhammer-40000-rogue-trader",
     "steamAppId": 2186680,
     "steamPositive": 87,
-    "steamReviews": 36176
+    "steamReviews": 36450
   },
   {
     "title": "Hollow Knight: Silksong",
@@ -13650,7 +13627,7 @@
     "rawgSlug": "hollow-knight-silksong",
     "steamAppId": 1030300,
     "steamPositive": 90,
-    "steamReviews": 412486
+    "steamReviews": 413583
   },
   {
     "title": "Death Stranding 2: On The Beach",
@@ -13673,30 +13650,7 @@
     "rawgSlug": "death-stranding-2",
     "steamAppId": 3280350,
     "steamPositive": 95,
-    "steamReviews": 19039
-  },
-  {
-    "title": "Cocoon",
-    "year": 2023,
-    "developer": "Geometric Interactive",
-    "genre": "Puzzle & Exploration",
-    "genreDetail": "Adventure, Indie, Puzzle",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 88,
-    "rawgRating": 4.37,
-    "rawgRatingsCount": 205,
-    "indie": true,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "From Jeppe Carlsen, the lead gameplay designer of LIMBO and INSIDE — COCOON takes you on an adventure across worlds within worlds. Master world-leaping mechanics and solve intricate puzzles to unravel a cosmic mystery.",
-    "rawgSlug": "cocoon-2",
-    "steamAppId": 1497440,
-    "steamPositive": 94,
-    "steamReviews": 8219
+    "steamReviews": 19164
   },
   {
     "title": "Persona 3 Reload",
@@ -13719,29 +13673,30 @@
     "rawgSlug": "persona-3-reload",
     "steamAppId": 2161700,
     "steamPositive": 94,
-    "steamReviews": 47182
+    "steamReviews": 47500
   },
   {
-    "title": "Hades II",
-    "year": 2025,
-    "developer": "Supergiant Games",
-    "genre": "RPG",
-    "genreDetail": "Action, Adventure, RPG, Indie",
+    "title": "Cocoon",
+    "year": 2023,
+    "developer": "Geometric Interactive",
+    "genre": "Puzzle & Exploration",
+    "genreDetail": "Adventure, Indie, Puzzle",
     "platforms": [
-      "PC"
+      "PC",
+      "PlayStation"
     ],
-    "metacritic": 94,
+    "metacritic": 88,
     "rawgRating": 4.36,
-    "rawgRatingsCount": 149,
+    "rawgRatingsCount": 206,
     "indie": true,
     "modes": [
       "Single-player"
     ],
-    "note": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
-    "rawgSlug": "hades-ii",
-    "steamAppId": 1145350,
-    "steamPositive": 95,
-    "steamReviews": 117533
+    "note": "From Jeppe Carlsen, the lead gameplay designer of LIMBO and INSIDE — COCOON takes you on an adventure across worlds within worlds. Master world-leaping mechanics and solve intricate puzzles to unravel a cosmic mystery.",
+    "rawgSlug": "cocoon-2",
+    "steamAppId": 1497440,
+    "steamPositive": 94,
+    "steamReviews": 8219
   },
   {
     "title": "Lost in Play",
@@ -13767,6 +13722,28 @@
     "steamReviews": 8745
   },
   {
+    "title": "Hades II",
+    "year": 2025,
+    "developer": "Supergiant Games",
+    "genre": "RPG",
+    "genreDetail": "Action, Adventure, RPG, Indie",
+    "platforms": [
+      "PC"
+    ],
+    "metacritic": 94,
+    "rawgRating": 4.35,
+    "rawgRatingsCount": 150,
+    "indie": true,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Battle beyond the Underworld using dark sorcery to take on the Titan of Time in this bewitching sequel to the award-winning rogue-like dungeon crawler.",
+    "rawgSlug": "hades-ii",
+    "steamAppId": 1145350,
+    "steamPositive": 95,
+    "steamReviews": 117778
+  },
+  {
     "title": "Kingdom Come: Deliverance II",
     "year": 2025,
     "developer": "Warhorse Studios",
@@ -13787,7 +13764,7 @@
     "rawgSlug": "kingdom-come-deliverance-ii",
     "steamAppId": 1771300,
     "steamPositive": 93,
-    "steamReviews": 152007
+    "steamReviews": 152448
   },
   {
     "title": "Astro Bot",
@@ -13833,7 +13810,7 @@
     "rawgSlug": "marvels-spider-man-2",
     "steamAppId": 2651280,
     "steamPositive": 84,
-    "steamReviews": 36246
+    "steamReviews": 36544
   },
   {
     "title": "Pragmata",
@@ -13856,7 +13833,7 @@
     "rawgSlug": "pragmata",
     "steamAppId": 3357650,
     "steamPositive": 96,
-    "steamReviews": 38052
+    "steamReviews": 38256
   },
   {
     "title": "Dead Space",
@@ -13925,7 +13902,7 @@
     "rawgSlug": "chants-of-sennaar",
     "steamAppId": 1931770,
     "steamPositive": 98,
-    "steamReviews": 32558
+    "steamReviews": 32634
   },
   {
     "title": "Slay the Princess",
@@ -13972,7 +13949,7 @@
     "rawgSlug": "we-were-here-forever",
     "steamAppId": 1341290,
     "steamPositive": 90,
-    "steamReviews": 16568
+    "steamReviews": 16585
   },
   {
     "title": "Doom: The Dark Ages",
@@ -14041,7 +14018,7 @@
     "rawgSlug": "nine-sols",
     "steamAppId": 1809540,
     "steamPositive": 94,
-    "steamReviews": 41841
+    "steamReviews": 42024
   },
   {
     "title": "Bomb Rush Cyberfunk",
@@ -14109,7 +14086,7 @@
     "rawgSlug": "forza-horizon-6",
     "steamAppId": 2483190,
     "steamPositive": 81,
-    "steamReviews": 104522
+    "steamReviews": 105083
   },
   {
     "title": "Satisfactory",
@@ -14133,7 +14110,7 @@
     "rawgSlug": "satisfactory",
     "steamAppId": 526870,
     "steamPositive": 97,
-    "steamReviews": 240798
+    "steamReviews": 241091
   },
   {
     "title": "Hi-Fi Rush",
@@ -14248,7 +14225,7 @@
     "rawgSlug": "metaphor-refantazio",
     "steamAppId": 2679460,
     "steamPositive": 89,
-    "steamReviews": 26118
+    "steamReviews": 26178
   },
   {
     "title": "The Alters",
@@ -14262,7 +14239,7 @@
     ],
     "metacritic": 85,
     "rawgRating": 4.29,
-    "rawgRatingsCount": 96,
+    "rawgRatingsCount": 97,
     "indie": false,
     "modes": [
       "Single-player"
@@ -14294,7 +14271,7 @@
     "rawgSlug": "guardians-of-the-galaxy",
     "steamAppId": 1088850,
     "steamPositive": 93,
-    "steamReviews": 35923
+    "steamReviews": 35962
   },
   {
     "title": "A Plague Tale: Requiem",
@@ -14366,7 +14343,7 @@
     "rawgSlug": "forza-horizon-5",
     "steamAppId": 1551360,
     "steamPositive": 89,
-    "steamReviews": 264996
+    "steamReviews": 265522
   },
   {
     "title": "Indiana Jones and the Great Circle",
@@ -14411,7 +14388,7 @@
     "rawgSlug": "against-the-storm",
     "steamAppId": 1336490,
     "steamPositive": 94,
-    "steamReviews": 34157
+    "steamReviews": 34300
   },
   {
     "title": "Bramble: The Mountain King",
@@ -14502,7 +14479,7 @@
     "rawgSlug": "like-a-dragon-infinite-wealth",
     "steamAppId": 2072450,
     "steamPositive": 89,
-    "steamReviews": 16729
+    "steamReviews": 16742
   },
   {
     "title": "Reanimal",
@@ -14525,7 +14502,7 @@
     "rawgSlug": "reanimal",
     "steamAppId": 2129530,
     "steamPositive": 80,
-    "steamReviews": 15795
+    "steamReviews": 15836
   },
   {
     "title": "Ball x Pit",
@@ -14547,7 +14524,7 @@
     "rawgSlug": "ball-x-pit",
     "steamAppId": 2062430,
     "steamPositive": 94,
-    "steamReviews": 26246
+    "steamReviews": 26284
   },
   {
     "title": "Dredge",
@@ -14584,7 +14561,7 @@
     ],
     "metacritic": 90,
     "rawgRating": 4.24,
-    "rawgRatingsCount": 82,
+    "rawgRatingsCount": 83,
     "indie": true,
     "modes": [
       "Single-player"
@@ -14801,7 +14778,7 @@
     "rawgSlug": "helldivers-2",
     "steamAppId": 553850,
     "steamPositive": 73,
-    "steamReviews": 863097
+    "steamReviews": 863398
   },
   {
     "title": "Ghost of Yotei",
@@ -14868,7 +14845,7 @@
     "rawgSlug": "citizen-sleeper",
     "steamAppId": 1578650,
     "steamPositive": 92,
-    "steamReviews": 8499
+    "steamReviews": 8600
   },
   {
     "title": "Mouthwashing",
@@ -14912,7 +14889,7 @@
     "rawgSlug": "vampire-survivors",
     "steamAppId": 1794680,
     "steamPositive": 98,
-    "steamReviews": 254925
+    "steamReviews": 255014
   },
   {
     "title": "Thank Goodness You're Here!",
@@ -14957,7 +14934,7 @@
     "rawgSlug": "tiny-bunny",
     "steamAppId": 1421250,
     "steamPositive": 84,
-    "steamReviews": 29596
+    "steamReviews": 29625
   },
   {
     "title": "Pizza Tower",
@@ -15027,30 +15004,7 @@
     "rawgSlug": "monster-hunter-wilds",
     "steamAppId": 2246340,
     "steamPositive": 53,
-    "steamReviews": 206808
-  },
-  {
-    "title": "Blue Prince",
-    "year": 2025,
-    "developer": "Dogubomb",
-    "genre": "Strategy & 4X",
-    "genreDetail": "Adventure, Strategy, Indie, Puzzle",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 92,
-    "rawgRating": 4.16,
-    "rawgRatingsCount": 61,
-    "indie": true,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Welcome to Mt. Holly, where every dawn unveils a new mystery. Navigate through shifting corridors and ever-changing chambers in this genre-defying strategy puzzle adventure. But will your unpredictable path lead you to the rumored Room 46?",
-    "rawgSlug": "blue-prince",
-    "steamAppId": 1569580,
-    "steamPositive": 85,
-    "steamReviews": 18420
+    "steamReviews": 207283
   },
   {
     "title": "Warhammer 40,000: Space Marine II",
@@ -15073,7 +15027,30 @@
     "rawgSlug": "warhammer-40000-space-marine-ii",
     "steamAppId": 2183900,
     "steamPositive": 84,
-    "steamReviews": 179392
+    "steamReviews": 179957
+  },
+  {
+    "title": "Blue Prince",
+    "year": 2025,
+    "developer": "Dogubomb",
+    "genre": "Strategy & 4X",
+    "genreDetail": "Adventure, Strategy, Indie, Puzzle",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 92,
+    "rawgRating": 4.15,
+    "rawgRatingsCount": 62,
+    "indie": true,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Welcome to Mt. Holly, where every dawn unveils a new mystery. Navigate through shifting corridors and ever-changing chambers in this genre-defying strategy puzzle adventure. But will your unpredictable path lead you to the rumored Room 46?",
+    "rawgSlug": "blue-prince",
+    "steamAppId": 1569580,
+    "steamPositive": 85,
+    "steamReviews": 18477
   },
   {
     "title": "The Looker",
@@ -15120,7 +15097,7 @@
     "rawgSlug": "battlefield-6-2",
     "steamAppId": 2807960,
     "steamPositive": 62,
-    "steamReviews": 308913
+    "steamReviews": 309665
   },
   {
     "title": "Crime Scene Cleaner",
@@ -15143,7 +15120,7 @@
     "rawgSlug": "crime-scene-cleaner",
     "steamAppId": 1040200,
     "steamPositive": 98,
-    "steamReviews": 33732
+    "steamReviews": 33795
   },
   {
     "title": "Cult of the Lamb",
@@ -15166,7 +15143,7 @@
     "rawgSlug": "cult-of-the-lamb",
     "steamAppId": 1313140,
     "steamPositive": 95,
-    "steamReviews": 115426
+    "steamReviews": 115707
   },
   {
     "title": "Armored Core VI: Fires of Rubicon",
@@ -15257,7 +15234,7 @@
     "rawgSlug": "miside",
     "steamAppId": 2527500,
     "steamPositive": 97,
-    "steamReviews": 124600
+    "steamReviews": 124670
   },
   {
     "title": "PEAK.",
@@ -15323,7 +15300,7 @@
     "rawgSlug": "no-im-not-a-human",
     "steamAppId": 3180070,
     "steamPositive": 93,
-    "steamReviews": 29085
+    "steamReviews": 29235
   },
   {
     "title": "Like a Dragon: Ishin!",
@@ -15369,7 +15346,7 @@
     "rawgSlug": "world-of-horror",
     "steamAppId": 913740,
     "steamPositive": 89,
-    "steamReviews": 9157
+    "steamReviews": 9160
   },
   {
     "title": "Tabletop Simulator",
@@ -15392,8 +15369,8 @@
     "note": "Tabletop Simulator is the only simulator where you can let your aggression out by flipping the table! There are no rules to follow: just you, a physics sandbox, and your friends. Make your own online board games or play the thousands of community created mods. Unlimited gaming possibilities!",
     "rawgSlug": "tabletop-simulator",
     "steamAppId": 286160,
-    "steamPositive": 87,
-    "steamReviews": 51800
+    "steamPositive": 85,
+    "steamReviews": 52632
   },
   {
     "title": "Return to Monkey Island",
@@ -15461,7 +15438,7 @@
     "rawgSlug": "brotato",
     "steamAppId": 1942280,
     "steamPositive": 95,
-    "steamReviews": 116891
+    "steamReviews": 117013
   },
   {
     "title": "The Invincible",
@@ -15508,7 +15485,7 @@
     "rawgSlug": "street-fighter-6",
     "steamAppId": 1364780,
     "steamPositive": 80,
-    "steamReviews": 52774
+    "steamReviews": 52972
   },
   {
     "title": "Planet of Lana",
@@ -15553,7 +15530,7 @@
     "rawgSlug": "manor-lords",
     "steamAppId": 1363080,
     "steamPositive": 84,
-    "steamReviews": 79388
+    "steamReviews": 79490
   },
   {
     "title": "Megabonk",
@@ -15575,7 +15552,7 @@
     "rawgSlug": "megabonk",
     "steamAppId": 3405340,
     "steamPositive": 94,
-    "steamReviews": 102763
+    "steamReviews": 104113
   },
   {
     "title": "Ready or Not",
@@ -15599,8 +15576,8 @@
     "note": "Ready or Not is an intense, tactical, first-person shooter that depicts a modern-day world in which SWAT police units are called to defuse hostile and confronting situations.",
     "rawgSlug": "ready-or-not",
     "steamAppId": 1144200,
-    "steamPositive": 79,
-    "steamReviews": 271927
+    "steamPositive": 80,
+    "steamReviews": 273145
   },
   {
     "title": "Age of Wonders 4",
@@ -15625,7 +15602,30 @@
     "rawgSlug": "age-of-wonders-4",
     "steamAppId": 1669000,
     "steamPositive": 80,
-    "steamReviews": 17760
+    "steamReviews": 17836
+  },
+  {
+    "title": "Mixtape",
+    "year": 2026,
+    "developer": "Beethoven and Dinosaur",
+    "genre": "Action & Adventure",
+    "genreDetail": "Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": 87,
+    "rawgRating": 4,
+    "rawgRatingsCount": 43,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "On their last night together, three friends embark on one final adventure. Play through a mixtape of memories, set to the soundtrack of a generation.",
+    "rawgSlug": "mixtape",
+    "steamAppId": 2582320,
+    "steamPositive": 88,
+    "steamReviews": 8351
   },
   {
     "title": "BioShock 2 Remastered",
@@ -15639,7 +15639,7 @@
     ],
     "metacritic": null,
     "rawgRating": 4,
-    "rawgRatingsCount": 1016,
+    "rawgRatingsCount": 1017,
     "indie": false,
     "modes": [
       "Single-player"
@@ -15695,7 +15695,7 @@
     "rawgSlug": "jusant",
     "steamAppId": 1977170,
     "steamPositive": 93,
-    "steamReviews": 4198
+    "steamReviews": 4206
   },
   {
     "title": "Marvel's Midnight Suns",
@@ -15718,7 +15718,7 @@
     "rawgSlug": "marvels-midnight-suns",
     "steamAppId": 368260,
     "steamPositive": 82,
-    "steamReviews": 17387
+    "steamReviews": 17479
   },
   {
     "title": "Blade and Sorcery",
@@ -15740,7 +15740,7 @@
     "rawgSlug": "blade-and-sorcery",
     "steamAppId": 629730,
     "steamPositive": 96,
-    "steamReviews": 59793
+    "steamReviews": 59848
   },
   {
     "title": "Buckshot Roulette",
@@ -15762,30 +15762,7 @@
     "rawgSlug": "buckshot-roulette",
     "steamAppId": 2835570,
     "steamPositive": 95,
-    "steamReviews": 114559
-  },
-  {
-    "title": "Mixtape",
-    "year": 2026,
-    "developer": "Beethoven and Dinosaur",
-    "genre": "Action & Adventure",
-    "genreDetail": "Adventure",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 87,
-    "rawgRating": 3.98,
-    "rawgRatingsCount": 42,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "On their last night together, three friends embark on one final adventure. Play through a mixtape of memories, set to the soundtrack of a generation.",
-    "rawgSlug": "mixtape",
-    "steamAppId": 2582320,
-    "steamPositive": 88,
-    "steamReviews": 8282
+    "steamReviews": 114979
   },
   {
     "title": "PowerWash Simulator",
@@ -15811,27 +15788,28 @@
     "steamReviews": 51244
   },
   {
-    "title": "Prince of Persia: The Lost Crown",
+    "title": "Tekken 8",
     "year": 2024,
-    "developer": "Ubisoft Montpellier",
-    "genre": "Platformer & Metroidvania",
-    "genreDetail": "Action, Adventure, Platformer",
+    "developer": "Bandai Namco Studios",
+    "genre": "Fighting",
+    "genreDetail": "Action, Fighting",
     "platforms": [
       "PC",
       "PlayStation"
     ],
-    "metacritic": 85,
+    "metacritic": 91,
     "rawgRating": 3.97,
-    "rawgRatingsCount": 146,
+    "rawgRatingsCount": 73,
     "indie": false,
     "modes": [
-      "Single-player"
+      "Single-player",
+      "PvP"
     ],
-    "note": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate.",
-    "rawgSlug": "prince-of-persia-the-lost-crown",
-    "steamAppId": 2751000,
-    "steamPositive": 83,
-    "steamReviews": 7406
+    "note": "TEKKEN 8 is the latest addition to the TEKKEN series, the pinnacle of 3D fighting games. Join the fight with over 32 characters and bear witness to the next installment in this epic saga. Get ready for the biggest and best TEKKEN game ever made!",
+    "rawgSlug": "tekken-8",
+    "steamAppId": 1778820,
+    "steamPositive": 56,
+    "steamReviews": 47424
   },
   {
     "title": "Not For Broadcast",
@@ -15856,26 +15834,27 @@
     "steamReviews": 10424
   },
   {
-    "title": "Grand Theft Auto VI",
-    "year": 2026,
-    "developer": "Rockstar Games",
-    "genre": "Action & Adventure",
-    "genreDetail": "Action",
+    "title": "Prince of Persia: The Lost Crown",
+    "year": 2024,
+    "developer": "Ubisoft Montpellier",
+    "genre": "Platformer & Metroidvania",
+    "genreDetail": "Action, Adventure, Platformer",
     "platforms": [
+      "PC",
       "PlayStation"
     ],
-    "metacritic": 99,
+    "metacritic": 85,
     "rawgRating": 3.96,
-    "rawgRatingsCount": 137,
+    "rawgRatingsCount": 147,
     "indie": false,
     "modes": [
       "Single-player"
     ],
-    "note": "The first new Grand Theft Auto since 2013. Jason and Lucia are a couple on the wrong side of the law, in Vice City and the rest of Leonida.",
-    "rawgSlug": "grand-theft-aito-vi",
-    "steamAppId": null,
-    "steamPositive": null,
-    "steamReviews": null
+    "note": "Dash into a stylish and thrilling action-adventure platformer set in a mythological Persian world where the boundaries of time and space are yours to manipulate.",
+    "rawgSlug": "prince-of-persia-the-lost-crown",
+    "steamAppId": 2751000,
+    "steamPositive": 83,
+    "steamReviews": 7449
   },
   {
     "title": "Strange Horticulture",
@@ -15897,7 +15876,7 @@
     "rawgSlug": "strange-horticulture",
     "steamAppId": 1574580,
     "steamPositive": 94,
-    "steamReviews": 15225
+    "steamReviews": 15272
   },
   {
     "title": "Indika",
@@ -15920,31 +15899,7 @@
     "rawgSlug": "indika",
     "steamAppId": 1373960,
     "steamPositive": 89,
-    "steamReviews": 7416
-  },
-  {
-    "title": "Tekken 8",
-    "year": 2024,
-    "developer": "Bandai Namco Studios",
-    "genre": "Fighting",
-    "genreDetail": "Action, Fighting",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": 91,
-    "rawgRating": 3.96,
-    "rawgRatingsCount": 72,
-    "indie": false,
-    "modes": [
-      "Single-player",
-      "PvP"
-    ],
-    "note": "TEKKEN 8 is the latest addition to the TEKKEN series, the pinnacle of 3D fighting games. Join the fight with over 32 characters and bear witness to the next installment in this epic saga. Get ready for the biggest and best TEKKEN game ever made!",
-    "rawgSlug": "tekken-8",
-    "steamAppId": 1778820,
-    "steamPositive": 56,
-    "steamReviews": 47344
+    "steamReviews": 7481
   },
   {
     "title": "The Bookwalker: Thief of Tales",
@@ -15992,6 +15947,28 @@
     "steamReviews": 10375
   },
   {
+    "title": "Grand Theft Auto VI",
+    "year": 2026,
+    "developer": "Rockstar Games",
+    "genre": "Action & Adventure",
+    "genreDetail": "Action",
+    "platforms": [
+      "PlayStation"
+    ],
+    "metacritic": 99,
+    "rawgRating": 3.95,
+    "rawgRatingsCount": 146,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "The first new Grand Theft Auto since 2013. Jason and Lucia are a couple on the wrong side of the law, in Vice City and the rest of Leonida.",
+    "rawgSlug": "grand-theft-aito-vi",
+    "steamAppId": null,
+    "steamPositive": null,
+    "steamReviews": null
+  },
+  {
     "title": "Norco",
     "year": 2022,
     "developer": "Geography of Robots",
@@ -16033,7 +16010,7 @@
     "rawgSlug": "deep-rock-galactic-survivor",
     "steamAppId": 2321470,
     "steamPositive": 86,
-    "steamReviews": 47116
+    "steamReviews": 47153
   },
   {
     "title": "IXION",
@@ -16079,7 +16056,7 @@
     "rawgSlug": "escape-from-tarkov",
     "steamAppId": 3932890,
     "steamPositive": 52,
-    "steamReviews": 63733
+    "steamReviews": 64573
   },
   {
     "title": "Tainted Grail: The Fall of Avalon",
@@ -16102,7 +16079,7 @@
     "rawgSlug": "tainted-grail-the-fall-of-avalon",
     "steamAppId": 1466060,
     "steamPositive": 87,
-    "steamReviews": 35352
+    "steamReviews": 35519
   },
   {
     "title": "Storyteller",
@@ -16124,7 +16101,7 @@
     "rawgSlug": "storyteller-2",
     "steamAppId": 1624540,
     "steamPositive": 89,
-    "steamReviews": 8680
+    "steamReviews": 8732
   },
   {
     "title": "Dying Light: The Beast",
@@ -16149,7 +16126,7 @@
     "rawgSlug": "dying-light-the-beast",
     "steamAppId": 3008130,
     "steamPositive": 86,
-    "steamReviews": 62737
+    "steamReviews": 63076
   },
   {
     "title": "Senua's Saga: Hellblade II",
@@ -16196,7 +16173,7 @@
     "rawgSlug": "core-keeper",
     "steamAppId": 1621690,
     "steamPositive": 92,
-    "steamReviews": 52202
+    "steamReviews": 52242
   },
   {
     "title": "Little Kitty, Big City",
@@ -16288,7 +16265,7 @@
     "rawgSlug": "thronefall",
     "steamAppId": 2239150,
     "steamPositive": 95,
-    "steamReviews": 23590
+    "steamReviews": 23622
   },
   {
     "title": "Hogwarts Legacy",
@@ -16302,7 +16279,7 @@
     ],
     "metacritic": 83,
     "rawgRating": 3.92,
-    "rawgRatingsCount": 970,
+    "rawgRatingsCount": 971,
     "indie": false,
     "modes": [
       "Single-player"
@@ -16311,7 +16288,7 @@
     "rawgSlug": "hogwarts-legacy",
     "steamAppId": 990080,
     "steamPositive": 89,
-    "steamReviews": 281420
+    "steamReviews": 282142
   },
   {
     "title": "Oxenfree II: Lost Signals",
@@ -16430,6 +16407,29 @@
     "steamReviews": 7207
   },
   {
+    "title": "Nobody Wants to Die",
+    "year": 2024,
+    "developer": "Critical Hit Games",
+    "genre": "Action & Adventure",
+    "genreDetail": "Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": null,
+    "rawgRating": 3.9,
+    "rawgRatingsCount": 65,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Lose yourself in the dystopian world of New York, 2329; immortality comes at a price that someone has to pay. In this interactive noir story, lead the investigation using advanced technology, as Detective James Karra who risks it all in pursuit of a serial killer targeting the city’s elite.",
+    "rawgSlug": "nobody-wants-to-die",
+    "steamAppId": 1939970,
+    "steamPositive": 82,
+    "steamReviews": 6238
+  },
+  {
     "title": "Cronos: The New Dawn",
     "year": 2025,
     "developer": "Bloober Team",
@@ -16450,7 +16450,7 @@
     "rawgSlug": "cronos-the-new-dawn",
     "steamAppId": 2101960,
     "steamPositive": 86,
-    "steamReviews": 8624
+    "steamReviews": 8696
   },
   {
     "title": "Raft",
@@ -16589,30 +16589,7 @@
     "rawgSlug": "crimson-desert",
     "steamAppId": 3321460,
     "steamPositive": 84,
-    "steamReviews": 129078
-  },
-  {
-    "title": "Nobody Wants to Die",
-    "year": 2024,
-    "developer": "Critical Hit Games",
-    "genre": "Action & Adventure",
-    "genreDetail": "Adventure",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": null,
-    "rawgRating": 3.88,
-    "rawgRatingsCount": 65,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Lose yourself in the dystopian world of New York, 2329; immortality comes at a price that someone has to pay. In this interactive noir story, lead the investigation using advanced technology, as Detective James Karra who risks it all in pursuit of a serial killer targeting the city’s elite.",
-    "rawgSlug": "nobody-wants-to-die",
-    "steamAppId": 1939970,
-    "steamPositive": 82,
-    "steamReviews": 6238
+    "steamReviews": 129765
   },
   {
     "title": "Dorfromantik",
@@ -16865,7 +16842,7 @@
     "rawgSlug": "songs-of-conquest",
     "steamAppId": 867210,
     "steamPositive": 85,
-    "steamReviews": 12307
+    "steamReviews": 12312
   },
   {
     "title": "Ghostrunner",
@@ -17006,7 +16983,7 @@
     "rawgSlug": "the-elder-scrolls-iv-oblivion-remastered",
     "steamAppId": 2623190,
     "steamPositive": 75,
-    "steamReviews": 60521
+    "steamReviews": 60620
   },
   {
     "title": "Vampire: The Masquerade – Bloodlines 2",
@@ -17043,7 +17020,7 @@
     ],
     "metacritic": null,
     "rawgRating": 3.82,
-    "rawgRatingsCount": 280,
+    "rawgRatingsCount": 281,
     "indie": false,
     "modes": [
       "Single-player"
@@ -17104,7 +17081,7 @@
     "rawgSlug": "sniper-elite-5",
     "steamAppId": 1029690,
     "steamPositive": 83,
-    "steamReviews": 25932
+    "steamReviews": 26007
   },
   {
     "title": "Dragon’s Dogma 2",
@@ -17127,7 +17104,7 @@
     "rawgSlug": "dragons-dogma-2",
     "steamAppId": 2054970,
     "steamPositive": 64,
-    "steamReviews": 80006
+    "steamReviews": 80123
   },
   {
     "title": "The Entropy Centre",
@@ -17150,7 +17127,7 @@
     "rawgSlug": "the-entropy-centre",
     "steamAppId": 1730590,
     "steamPositive": 88,
-    "steamReviews": 3449
+    "steamReviews": 3458
   },
   {
     "title": "ARC Raiders",
@@ -17175,7 +17152,7 @@
     "rawgSlug": "arc-raiders",
     "steamAppId": 1808500,
     "steamPositive": 81,
-    "steamReviews": 316293
+    "steamReviews": 316710
   },
   {
     "title": "The Thaumaturge",
@@ -17197,7 +17174,7 @@
     "rawgSlug": "the-thaumaturge",
     "steamAppId": 1684350,
     "steamPositive": 81,
-    "steamReviews": 4076
+    "steamReviews": 4162
   },
   {
     "title": "Darkest Dungeon 2",
@@ -17219,7 +17196,7 @@
     "rawgSlug": "darkest-dungeon-2",
     "steamAppId": 1940340,
     "steamPositive": 74,
-    "steamReviews": 24928
+    "steamReviews": 24959
   },
   {
     "title": "Aperture Desk Job",
@@ -17263,7 +17240,7 @@
     "rawgSlug": "dome-keeper",
     "steamAppId": 1637320,
     "steamPositive": 92,
-    "steamReviews": 19783
+    "steamReviews": 20046
   },
   {
     "title": "Party Animals",
@@ -17288,7 +17265,7 @@
     "rawgSlug": "party-animals-2",
     "steamAppId": 1260320,
     "steamPositive": 81,
-    "steamReviews": 57325
+    "steamReviews": 57442
   },
   {
     "title": "Pacific Drive",
@@ -17311,7 +17288,7 @@
     "rawgSlug": "pacific-drive",
     "steamAppId": 1458140,
     "steamPositive": 83,
-    "steamReviews": 22109
+    "steamReviews": 22185
   },
   {
     "title": "Victoria 3",
@@ -17333,8 +17310,31 @@
     "note": "Paradox Development Studio invites you to build your ideal society in the tumult of the exciting and transformative 19th century. Balance the competing interests in your society and earn your place in the sun in Victoria 3, one of the most anticipated games in Paradox’s history.",
     "rawgSlug": "victoria-3",
     "steamAppId": 529340,
+    "steamPositive": 70,
+    "steamReviews": 42253
+  },
+  {
+    "title": "Mafia: The Old Country",
+    "year": 2025,
+    "developer": "Hangar 13",
+    "genre": "Action & Adventure",
+    "genreDetail": "Action, Adventure",
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "metacritic": null,
+    "rawgRating": 3.79,
+    "rawgRatingsCount": 98,
+    "indie": false,
+    "modes": [
+      "Single-player"
+    ],
+    "note": "Uncover the origins of organized crime in Mafia: The Old Country, a gritty mob story set in the brutal underworld of 1900s Sicily. Fight to survive as Enzo Favara and prove your worth to the Family in this immersive third-person action-adventure.",
+    "rawgSlug": "mafia-the-old-country",
+    "steamAppId": 1941540,
     "steamPositive": 71,
-    "steamReviews": 42086
+    "steamReviews": 21713
   },
   {
     "title": "Wartales",
@@ -17356,7 +17356,7 @@
     "rawgSlug": "wartales",
     "steamAppId": 1527950,
     "steamPositive": 85,
-    "steamReviews": 32961
+    "steamReviews": 33003
   },
   {
     "title": "Endling - Extinction is Forever",
@@ -17403,7 +17403,7 @@
     "rawgSlug": "schedule-i",
     "steamAppId": 3164500,
     "steamPositive": 97,
-    "steamReviews": 297465
+    "steamReviews": 298285
   },
   {
     "title": "Ghostrunner 2",
@@ -17427,29 +17427,6 @@
     "steamAppId": 2144740,
     "steamPositive": 80,
     "steamReviews": 8241
-  },
-  {
-    "title": "Mafia: The Old Country",
-    "year": 2025,
-    "developer": "Hangar 13",
-    "genre": "Action & Adventure",
-    "genreDetail": "Action, Adventure",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": null,
-    "rawgRating": 3.78,
-    "rawgRatingsCount": 96,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Uncover the origins of organized crime in Mafia: The Old Country, a gritty mob story set in the brutal underworld of 1900s Sicily. Fight to survive as Enzo Favara and prove your worth to the Family in this immersive third-person action-adventure.",
-    "rawgSlug": "mafia-the-old-country",
-    "steamAppId": 1941540,
-    "steamPositive": 71,
-    "steamReviews": 21713
   },
   {
     "title": "Terra Nil",
@@ -17493,7 +17470,7 @@
     "rawgSlug": "stalker-2",
     "steamAppId": 1643320,
     "steamPositive": 81,
-    "steamReviews": 111400
+    "steamReviews": 111556
   },
   {
     "title": "Contraband Police",
@@ -17515,7 +17492,7 @@
     "rawgSlug": "contraband-police",
     "steamAppId": 756800,
     "steamPositive": 95,
-    "steamReviews": 25369
+    "steamReviews": 25400
   },
   {
     "title": "Chained Together",
@@ -17539,7 +17516,7 @@
     "rawgSlug": "chained-together-2",
     "steamAppId": 2567870,
     "steamPositive": 89,
-    "steamReviews": 56124
+    "steamReviews": 56346
   },
   {
     "title": "Forgive Me Father",
@@ -17584,32 +17561,30 @@
     "rawgSlug": "remnant-2",
     "steamAppId": 1282100,
     "steamPositive": 82,
-    "steamReviews": 47679
+    "steamReviews": 47830
   },
   {
-    "title": "V Rising",
-    "year": 2024,
-    "developer": "Stunlock Studios",
-    "genre": "MMO & Online",
-    "genreDetail": "Action, Adventure, Massively Multiplayer",
+    "title": "Silent Hill f",
+    "year": 2025,
+    "developer": "NeoBards Entertainment",
+    "genre": "Action & Adventure",
+    "genreDetail": "Action, Adventure",
     "platforms": [
-      "PC"
+      "PC",
+      "PlayStation"
     ],
     "metacritic": null,
-    "rawgRating": 3.73,
-    "rawgRatingsCount": 182,
+    "rawgRating": 3.74,
+    "rawgRatingsCount": 106,
     "indie": false,
     "modes": [
-      "Single-player",
-      "Co-op",
-      "PvP",
-      "Live-service"
+      "Single-player"
     ],
-    "note": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing, open world full of mystery. Gain allies online and conquer the land of the living.",
-    "rawgSlug": "v-rising",
-    "steamAppId": 1604030,
-    "steamPositive": 89,
-    "steamReviews": 111490
+    "note": "Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
+    "rawgSlug": "silent-hill-f",
+    "steamAppId": 2947440,
+    "steamPositive": 79,
+    "steamReviews": 20796
   },
   {
     "title": "OlliOlli World",
@@ -17682,29 +17657,6 @@
     "steamReviews": 6671
   },
   {
-    "title": "Silent Hill f",
-    "year": 2025,
-    "developer": "NeoBards Entertainment",
-    "genre": "Action & Adventure",
-    "genreDetail": "Action, Adventure",
-    "platforms": [
-      "PC",
-      "PlayStation"
-    ],
-    "metacritic": null,
-    "rawgRating": 3.73,
-    "rawgRatingsCount": 106,
-    "indie": false,
-    "modes": [
-      "Single-player"
-    ],
-    "note": "Hinako's hometown is engulfed in fog, driving her to fight grotesque monsters and solve eerie puzzles. Uncover the disturbing beauty hidden in terror.",
-    "rawgSlug": "silent-hill-f",
-    "steamAppId": 2947440,
-    "steamPositive": 79,
-    "steamReviews": 20796
-  },
-  {
     "title": "Replaced",
     "year": 2026,
     "developer": "Sad Cat Studios",
@@ -17770,7 +17722,32 @@
     "rawgSlug": "metal-gear-solid-delta-snake-eater",
     "steamAppId": 2417610,
     "steamPositive": 82,
-    "steamReviews": 14196
+    "steamReviews": 14197
+  },
+  {
+    "title": "V Rising",
+    "year": 2024,
+    "developer": "Stunlock Studios",
+    "genre": "MMO & Online",
+    "genreDetail": "Action, Adventure, Massively Multiplayer",
+    "platforms": [
+      "PC"
+    ],
+    "metacritic": null,
+    "rawgRating": 3.71,
+    "rawgRatingsCount": 183,
+    "indie": false,
+    "modes": [
+      "Single-player",
+      "Co-op",
+      "PvP",
+      "Live-service"
+    ],
+    "note": "Awaken as a Vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing, open world full of mystery. Gain allies online and conquer the land of the living.",
+    "rawgSlug": "v-rising",
+    "steamAppId": 1604030,
+    "steamPositive": 89,
+    "steamReviews": 111490
   },
   {
     "title": "Potion Craft: Alchemist Simulator",
@@ -17840,7 +17817,7 @@
     "rawgSlug": "marvel-rivals",
     "steamAppId": 2767030,
     "steamPositive": 74,
-    "steamReviews": 432275
+    "steamReviews": 433542
   },
   {
     "title": "Turbo Overkill",
@@ -17862,7 +17839,7 @@
     "rawgSlug": "turbo-overkill",
     "steamAppId": 1328350,
     "steamPositive": 94,
-    "steamReviews": 6533
+    "steamReviews": 6537
   },
   {
     "title": "The Finals",
@@ -17885,7 +17862,7 @@
     "rawgSlug": "the-finals",
     "steamAppId": 2073850,
     "steamPositive": 78,
-    "steamReviews": 283958
+    "steamReviews": 284036
   },
   {
     "title": "Trepang2",
@@ -17929,7 +17906,7 @@
     "rawgSlug": "good-pizza-great-pizza",
     "steamAppId": 770810,
     "steamPositive": 87,
-    "steamReviews": 6466
+    "steamReviews": 6486
   },
   {
     "title": "Have a Nice Death",
@@ -17951,7 +17928,7 @@
     "rawgSlug": "have-a-nice-death",
     "steamAppId": 1740720,
     "steamPositive": 85,
-    "steamReviews": 9837
+    "steamReviews": 9855
   },
   {
     "title": "Rollerdrome",
@@ -18022,7 +17999,7 @@
     "rawgSlug": "enshrouded-2",
     "steamAppId": 1203620,
     "steamPositive": 86,
-    "steamReviews": 108513
+    "steamReviews": 108723
   },
   {
     "title": "South of Midnight",
@@ -18043,8 +18020,8 @@
     "note": "South of Midnight is a new action-adventure from Compulsion Games. Explore the mythos and confront mysterious creatures of the Deep South in this modern folktale while learning to weave an ancient power to surmount obstacles and unravel your family’s hidden past.",
     "rawgSlug": "south-of-midnight",
     "steamAppId": 1934570,
-    "steamPositive": 94,
-    "steamReviews": 4617
+    "steamPositive": 93,
+    "steamReviews": 4665
   },
   {
     "title": "FIFA 23",
@@ -18089,7 +18066,7 @@
     "rawgSlug": "the-outer-worlds-2",
     "steamAppId": 1449110,
     "steamPositive": 72,
-    "steamReviews": 9008
+    "steamReviews": 9069
   },
   {
     "title": "Mortal Kombat 1",
@@ -18138,7 +18115,7 @@
     "rawgSlug": "tiny-tinas-wonderlands",
     "steamAppId": 1286680,
     "steamPositive": 70,
-    "steamReviews": 17962
+    "steamReviews": 17974
   },
   {
     "title": "Palworld",
@@ -18163,7 +18140,31 @@
     "rawgSlug": "palworld",
     "steamAppId": 1623730,
     "steamPositive": 94,
-    "steamReviews": 433544
+    "steamReviews": 434438
+  },
+  {
+    "title": "Path of Exile 2",
+    "year": 2026,
+    "developer": "Grinding Gear Games",
+    "genre": "MMO & Online",
+    "genreDetail": "Action, Adventure, RPG, Massively Multiplayer",
+    "platforms": [
+      "PC"
+    ],
+    "metacritic": null,
+    "rawgRating": 3.6,
+    "rawgRatingsCount": 73,
+    "indie": false,
+    "modes": [
+      "Single-player",
+      "Co-op",
+      "Live-service"
+    ],
+    "note": "Path of Exile 2 is a next generation Action RPG from Grinding Gear Games, featuring co-op for up to six players. Set years after the original Path of Exile, you will return to the dark world of Wraeclast and seek to end the corruption that is spreading.",
+    "rawgSlug": "path-of-exile-2",
+    "steamAppId": 2694490,
+    "steamPositive": 76,
+    "steamReviews": 260214
   },
   {
     "title": "Cities: Skylines 2",
@@ -18186,6 +18187,6 @@
     "rawgSlug": "cities-skylines-2",
     "steamAppId": 949230,
     "steamPositive": 58,
-    "steamReviews": 66252
+    "steamReviews": 66424
   }
 ]
