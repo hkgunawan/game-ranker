@@ -28,6 +28,8 @@
 // Why player-leaning: large-sample player sentiment is harder to skew than a
 // handful of professional reviews, so it's the more trustworthy default.
 
+import gamesData from "../data/games.json";
+
 export interface Game {
   title: string;
   year: number;
@@ -64,10 +66,13 @@ export interface Ranked extends Game {
 
 export type Tier = "S" | "A" | "A−" | "B" | "C";
 
-// Derived from the calendar (the dataset is rebuilt weekly by the cron, so this
-// stays current) — a hardcoded year would silently filter out next year's
-// releases and break the /best/<year> pages once the year rolls over.
-export const CURRENT_YEAR = new Date().getFullYear();
+// From the data, never from the clock: the site is built once a week, so in a new year
+// a browser's own clock would link to a page that isn't there yet.
+const YEARS = (gamesData as { year: number }[]).map((g) => g.year);
+export const CURRENT_YEAR = Math.max(...YEARS);
+const ENOUGH = 10; // games, for a list of its own
+/** The newest year with enough games for a "best of" page. */
+export const LIST_YEAR = Math.max(...YEARS.filter((year) => YEARS.filter((y) => y === year).length >= ENOUGH));
 const PROVISIONAL_FROM = CURRENT_YEAR - 1; // reviews of this and last year's games can still change
 const SAMPLE_FULL = 20_000; // player-sample size at which the verdict is fully trusted
 export const DEFAULT_USER_WEIGHT = 0.7; // player-leaning by default (critics drift)

@@ -13,6 +13,7 @@ import {
   MODES,
   TIER_LABEL,
   CURRENT_YEAR,
+  LIST_YEAR,
   DEFAULT_USER_WEIGHT,
   type Game,
   type Ranked,
@@ -287,8 +288,8 @@ export default function Home() {
       <nav aria-label="Best-of lists" className="mb-5 flex flex-wrap items-center gap-2 font-mono text-xs">
         <span className="text-[#7d8590]">best of:</span>
         {[
-          { href: `/best/${CURRENT_YEAR}`, label: `${CURRENT_YEAR}` },
-          { href: `/best/${CURRENT_YEAR - 1}`, label: `${CURRENT_YEAR - 1}` },
+          { href: `/best/${LIST_YEAR}`, label: `${LIST_YEAR}` },
+          { href: `/best/${LIST_YEAR - 1}`, label: `${LIST_YEAR - 1}` },
           { href: "/best/rpg", label: "RPGs" },
           { href: "/best/shooter-fps", label: "Shooters" },
           { href: "/best/action-adventure", label: "Action-Adventure" },
